@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "lastVerified": "Nov 2026",
   "cards": [
     {
@@ -24,10 +24,13 @@
         "travel": {
           "rate": 2
         },
-        "gas": {
+        "streaming": {
           "rate": 3
         },
-        "streaming": {
+        "gas_standalone": {
+          "rate": 3
+        },
+        "supermarket_fuel": {
           "rate": 3
         }
       },
@@ -245,20 +248,20 @@
         "dining": {
           "rate": 3
         },
-        "groceries": {
-          "rate": 5,
-          "annualCap": 1500,
-          "fallbackRate": 1,
-          "isRotating": true
-        },
-        "gas": {
-          "rate": 5,
-          "annualCap": 1500,
-          "fallbackRate": 1,
-          "isRotating": true
-        },
         "online_shopping": {
           "rate": 3
+        },
+        "supermarket": {
+          "rate": 5,
+          "annualCap": 1500,
+          "fallbackRate": 1,
+          "isRotating": true
+        },
+        "gas_standalone": {
+          "rate": 5,
+          "annualCap": 1500,
+          "fallbackRate": 1,
+          "isRotating": true
         }
       },
       "perks": {
@@ -276,6 +279,13 @@
         "3x dining & drugstores + 5% quarterly rotating categories ($1,500/qtr cap)",
         "0% foreign transaction fee · $0 annual fee",
         "Pools points with Sapphire Preferred or Reserve"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club"
+      ],
+      "networkNotes": [
+        "Mastercard: not accepted at U.S. Costco warehouses in-store; rotating grocery/gas quarters generally exclude Walmart/Target & warehouse clubs."
       ]
     },
     {
@@ -374,12 +384,12 @@
           "annualCap": 25000,
           "fallbackRate": 1
         },
-        "gas": {
+        "dining": {
           "rate": 2,
           "annualCap": 25000,
           "fallbackRate": 1
         },
-        "dining": {
+        "gas_standalone": {
           "rate": 2,
           "annualCap": 25000,
           "fallbackRate": 1
@@ -400,6 +410,30 @@
         "5% on internet, cable, phone & office supply stores (up to $25k/yr)",
         "2% at restaurants & gas stations",
         "Pools into transferable Chase Ultimate Rewards points"
+      ],
+      "sharedPools": [
+        {
+          "id": "chase-ink-cash-5x",
+          "label": "5% Internet, Cable, Phone & Office Supply ($25,000/yr)",
+          "categories": [
+            "streaming"
+          ],
+          "capAmount": 25000,
+          "period": "year"
+        },
+        {
+          "id": "chase-ink-cash-2x",
+          "label": "2% Gas Stations & Restaurants ($25,000/yr combined)",
+          "categories": [
+            "gas_standalone",
+            "dining"
+          ],
+          "capAmount": 25000,
+          "period": "year"
+        }
+      ],
+      "excludedChannels": [
+        "supermarket_fuel"
       ]
     },
     {
@@ -503,13 +537,13 @@
       "welcomeBonusText": "30,000–60,000 Marriott Bonvoy bonus points",
       "baseRate": 1,
       "categoryRates": {
-        "groceries": {
-          "rate": 2
-        },
         "streaming": {
           "rate": 2
         },
         "travel": {
+          "rate": 2
+        },
+        "supermarket": {
           "rate": 2
         }
       },
@@ -528,6 +562,10 @@
         "Up to 14x total at Marriott hotels (3x card) + 2x groceries, rideshare, streaming & internet",
         "$0 annual fee & 0% foreign transaction fees",
         "Automatic Marriott Bonvoy Silver Elite status (5 Elite Night Credits/yr)"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club"
       ]
     },
     {
@@ -546,22 +584,26 @@
       "welcomeBonusText": "85,000+ Marriott Bonvoy pts or 3–5 Free Night Awards after $3k spend",
       "baseRate": 2,
       "categoryRates": {
-        "groceries": {
-          "rate": 3
-        },
-        "gas": {
-          "rate": 3
-        },
         "dining": {
           "rate": 3
         },
         "travel": {
           "rate": 2
+        },
+        "supermarket": {
+          "rate": 3
+        },
+        "gas_standalone": {
+          "rate": 3
+        },
+        "supermarket_fuel": {
+          "rate": 3
         }
       },
       "sharedCapCategories": [
-        "groceries",
-        "gas",
+        "supermarket",
+        "gas_standalone",
+        "supermarket_fuel",
         "dining"
       ],
       "sharedCapAnnual": 6000,
@@ -597,6 +639,24 @@
         "Annual 35k-pt Marriott Free Night Award ($150+ conservative stay value) for $95 AF",
         "3x groceries, gas & dining (up to $6k/yr combined) · 2x everything else",
         "6x at Marriott properties & 0% foreign transaction fees"
+      ],
+      "sharedPools": [
+        {
+          "id": "chase-bonvoy-boundless-3x",
+          "label": "3x Supermarkets, Gas & Dining ($6,000/yr combined)",
+          "categories": [
+            "supermarket",
+            "gas_standalone",
+            "supermarket_fuel",
+            "dining"
+          ],
+          "capAmount": 6000,
+          "period": "year"
+        }
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club"
       ]
     },
     {
@@ -621,10 +681,13 @@
         "dining": {
           "rate": 5
         },
-        "groceries": {
+        "supermarket": {
           "rate": 5
         },
-        "gas": {
+        "gas_standalone": {
+          "rate": 5
+        },
+        "supermarket_fuel": {
           "rate": 5
         }
       },
@@ -672,6 +735,13 @@
         "10x at IHG hotels + 5x travel, dining, groceries & gas + 3x base IHG pts (~0.55¢/pt)",
         "Annual 40k-pt Anniversary Free Night Award + Fourth Night Free on award stays",
         "Updated $150 annual fee · 0% foreign transaction fees"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club"
+      ],
+      "networkNotes": [
+        "Mastercard: not accepted at U.S. Costco warehouses in-store."
       ]
     },
     {
@@ -726,7 +796,12 @@
       "welcomeBonusText": "$200 online cash rewards bonus after $1k spend",
       "baseRate": 1,
       "categoryRates": {
-        "groceries": {
+        "supermarket": {
+          "rate": 2,
+          "annualCap": 10000,
+          "fallbackRate": 1
+        },
+        "wholesale_club": {
           "rate": 2,
           "annualCap": 10000,
           "fallbackRate": 1
@@ -735,7 +810,7 @@
       "choiceBonusCategories": [
         "dining",
         "travel",
-        "gas",
+        "gas_standalone",
         "online_shopping"
       ],
       "choiceBonusRate": 3,
@@ -743,9 +818,10 @@
       "sharedCapCategories": [
         "dining",
         "travel",
-        "gas",
+        "gas_standalone",
         "online_shopping",
-        "groceries"
+        "supermarket",
+        "wholesale_club"
       ],
       "sharedCapAnnual": 10000,
       "perks": {
@@ -760,9 +836,32 @@
       "cardGradient": "linear-gradient(135deg, #991B1B 0%, #DC2626 65%, #7F1D1D 100%)",
       "cardTextTone": "light",
       "highlights": [
-        "3% in your choice of category (online shopping, dining, travel, or gas)",
-        "2% at grocery stores & wholesale clubs ($2,500/qtr combined cap)",
+        "3% in your choice of category (online shopping, dining, travel, or standalone gas/EV)",
+        "2% at supermarkets & wholesale clubs including Costco (shares $2,500/qtr = $10k/yr combined cap)",
         "$0 annual fee (boostable up to 50%–75% via BofA Rewards honors tiers)"
+      ],
+      "sharedPools": [
+        {
+          "id": "bofa-ccr-combined",
+          "label": "3% Choice + 2% Supermarkets & Wholesale Clubs ($2,500/qtr / $10,000/yr combined)",
+          "categories": [
+            "dining",
+            "travel",
+            "gas_standalone",
+            "online_shopping",
+            "supermarket",
+            "wholesale_club"
+          ],
+          "capAmount": 10000,
+          "period": "year",
+          "includeChoiceCategory": true
+        }
+      ],
+      "excludedChannels": [
+        "superstore"
+      ],
+      "networkNotes": [
+        "Visa: accepted at Costco warehouses (2% wholesale club); Walmart/Target in-store earn 1% base."
       ]
     },
     {
@@ -994,13 +1093,13 @@
         "dining": {
           "rate": 3
         },
-        "groceries": {
-          "rate": 3
-        },
         "travel": {
           "rate": 3
         },
-        "gas": {
+        "supermarket": {
+          "rate": 3
+        },
+        "gas_standalone": {
           "rate": 3
         }
       },
@@ -1034,6 +1133,14 @@
         "3x across dining, groceries, travel & gas · 0% FTF",
         "Unlocks 1:1 airline transfer partners for Double Cash & Strata",
         "$100 annual hotel savings benefit"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club",
+        "supermarket_fuel"
+      ],
+      "networkNotes": [
+        "Mastercard: not accepted at U.S. Costco warehouses; 3x grocery & gas exclude superstores, wholesale clubs, and supermarket gas pumps."
       ]
     },
     {
@@ -1066,6 +1173,9 @@
         "Flat 2% (1% buy + 1% pay) on every category with no caps",
         "Converts to transferable ThankYou points with Strata Premier",
         "$0 annual fee (3% foreign transaction fee)"
+      ],
+      "networkNotes": [
+        "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
       ]
     },
     {
@@ -1147,6 +1257,9 @@
         "6x Citi Nights dining (Fri/Sat eve) · 3x dining · 1.5x catch-all · 0% FTF",
         "$300 Citi Travel hotel + $200 Blacklane + $200 Splurge credits",
         "Priority Pass Select + 4 American Airlines Admirals Club passes"
+      ],
+      "networkNotes": [
+        "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
       ]
     },
     {
@@ -1164,12 +1277,6 @@
       "welcomeBonusText": "30,000 ThankYou pts after $1,000 spend",
       "baseRate": 1,
       "categoryRates": {
-        "groceries": {
-          "rate": 3
-        },
-        "gas": {
-          "rate": 3
-        },
         "streaming": {
           "rate": 3
         },
@@ -1178,6 +1285,12 @@
         },
         "dining": {
           "rate": 2
+        },
+        "supermarket": {
+          "rate": 3
+        },
+        "gas_standalone": {
+          "rate": 3
         }
       },
       "perks": {
@@ -1195,6 +1308,14 @@
         "3x supermarkets, gas & EV charging, transit & self-select streaming",
         "2x restaurants + 5x hotels/cars/attractions via cititravel.com",
         "$0 annual fee · pools ThankYou pts with Strata Premier / Elite"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club",
+        "supermarket_fuel"
+      ],
+      "networkNotes": [
+        "Mastercard: not accepted at U.S. Costco warehouses; 3x excludes superstores, wholesale clubs, and supermarket fuel."
       ]
     },
     {
@@ -1321,6 +1442,9 @@
         "Unlimited 2x transferable miles on every purchase",
         "Global Entry / TSA PreCheck credit + 0% foreign transaction fee",
         "Converts Savor cash back 1:1 into airline transfer miles"
+      ],
+      "networkNotes": [
+        "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
       ]
     },
     {
@@ -1354,6 +1478,9 @@
         "No-annual-fee access to Capital One airline transfer partners",
         "1.25x miles on every purchase · 0% foreign transaction fee",
         "Pairs with Savor for a $0 annual fee travel duo"
+      ],
+      "networkNotes": [
+        "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
       ]
     },
     {
@@ -1374,10 +1501,10 @@
         "dining": {
           "rate": 3
         },
-        "groceries": {
+        "streaming": {
           "rate": 3
         },
-        "streaming": {
+        "supermarket": {
           "rate": 3
         }
       },
@@ -1396,6 +1523,13 @@
         "Unlimited 3% on dining, groceries, entertainment & streaming",
         "Converts 1:1 into Venture Miles when paired with Venture / Venture X",
         "$0 annual fee & 0% foreign transaction fee"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club"
+      ],
+      "networkNotes": [
+        "Mastercard: not accepted at U.S. Costco warehouses; 3% grocery explicitly excludes Walmart & Target superstores."
       ]
     },
     {
@@ -1428,6 +1562,9 @@
         "Simple unlimited 1.5% cash back on every purchase",
         "$0 annual fee & 0% foreign transaction fee",
         "Can transfer cash rewards to Venture miles if paired"
+      ],
+      "networkNotes": [
+        "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
       ]
     },
     {
@@ -1452,10 +1589,10 @@
         "travel": {
           "rate": 3
         },
-        "gas": {
+        "streaming": {
           "rate": 3
         },
-        "streaming": {
+        "gas_standalone": {
           "rate": 3
         }
       },
@@ -1474,6 +1611,9 @@
         "3x across dining, travel, transit, gas & streaming for $0 fee",
         "Cell phone protection up to $600 & 0% foreign transaction fee",
         "Unlocks airline & hotel point transfers"
+      ],
+      "excludedChannels": [
+        "supermarket_fuel"
       ]
     },
     {
@@ -1583,10 +1723,10 @@
         "dining": {
           "rate": 3
         },
-        "groceries": {
+        "supermarket": {
           "rate": 3
         },
-        "gas": {
+        "gas_standalone": {
           "rate": 3
         }
       },
@@ -1605,6 +1745,14 @@
         "3% on dining, groceries, gas & Expedia/Hotels.com/Vrbo",
         "1.5% everywhere else · 0% foreign transaction fee",
         "Automatic One Key Silver status + cell phone protection"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club",
+        "supermarket_fuel"
+      ],
+      "networkNotes": [
+        "Mastercard: not accepted at U.S. Costco warehouses."
       ]
     },
     {
@@ -1644,6 +1792,9 @@
         "0.5x–1.25x pts on US rent/mortgage based on everyday spend ratio (up to $100k/yr)",
         "1x on all everyday purchases · 1:1 transfers to Hyatt, Alaska & United",
         "$0 annual fee & 0% foreign transaction fee"
+      ],
+      "networkNotes": [
+        "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
       ]
     },
     {
@@ -1673,7 +1824,7 @@
       },
       "choiceBonusCategories": [
         "dining",
-        "groceries"
+        "supermarket"
       ],
       "choiceBonusRate": 3,
       "choiceBonusAnnualCap": 25000,
@@ -1709,6 +1860,13 @@
         "3x on your choice of dining or groceries (up to $25k/yr) + 2x travel",
         "0.5x–1.25x on US rent/mortgage by spend ratio + $100 annual Bilt Cash credit",
         "Primary rental CDW, cell protection & 0% foreign transaction fee"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club"
+      ],
+      "networkNotes": [
+        "Mastercard: not accepted at U.S. Costco warehouses; grocery choice excludes Walmart/Target."
       ]
     },
     {
@@ -1777,6 +1935,9 @@
         "Flat 2x points on all everyday purchases + 0.5x–1.25x on US rent/mortgage",
         "$400 Bilt Travel hotel credit + $200 Bilt Cash + Priority Pass lounge access",
         "Primary rental CDW, cell protection & 0% foreign transaction fee"
+      ],
+      "networkNotes": [
+        "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
       ]
     },
     {
@@ -1800,13 +1961,13 @@
           "annualCap": 50000,
           "fallbackRate": 1
         },
-        "groceries": {
+        "travel": {
+          "rate": 3
+        },
+        "supermarket": {
           "rate": 4,
           "annualCap": 25000,
           "fallbackRate": 1
-        },
-        "travel": {
-          "rate": 3
         }
       },
       "perks": {
@@ -1874,6 +2035,13 @@
         "4x points at restaurants worldwide & US supermarkets",
         "Up to $424 in annual dining, Resy, Uber Cash & Dunkin credits · 0% FTF",
         "Transferable Membership Rewards to 20+ airline/hotel partners"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club"
+      ],
+      "networkNotes": [
+        "Amex: not accepted at Costco warehouses; 4x U.S. Supermarkets excludes Walmart, Target, and wholesale clubs."
       ]
     },
     {
@@ -2008,6 +2176,9 @@
         "Centurion Lounge, Delta Sky Club & Priority Pass access · 0% FTF",
         "5x direct flights + $600 FHR/THC hotel + $400 Resy + $300 Lululemon credits",
         "$300 digital entertainment, $200 Uber Cash, $200 airline fee & CLEAR+ credits"
+      ],
+      "networkNotes": [
+        "Amex: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
       ]
     },
     {
@@ -2069,6 +2240,9 @@
         "Broad 3x on travel, transit, rideshare & restaurants worldwide",
         "Up to $219 annual CLEAR+ membership credit · 0% FTF",
         "Only available by downgrading from Amex Gold or Platinum after Year 1"
+      ],
+      "networkNotes": [
+        "Amex: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
       ]
     },
     {
@@ -2086,18 +2260,18 @@
       "welcomeBonusText": "$250 statement credit after $3k spend",
       "baseRate": 1,
       "categoryRates": {
-        "groceries": {
+        "streaming": {
+          "rate": 6
+        },
+        "travel": {
+          "rate": 3
+        },
+        "supermarket": {
           "rate": 6,
           "annualCap": 6000,
           "fallbackRate": 1
         },
-        "streaming": {
-          "rate": 6
-        },
-        "gas": {
-          "rate": 3
-        },
-        "travel": {
+        "gas_standalone": {
           "rate": 3
         }
       },
@@ -2133,6 +2307,14 @@
         "6% cash back at US supermarkets (up to $6,000/yr)",
         "6% on select US streaming subscriptions",
         "3% on transit & US gas stations (2.7% foreign tx fee)"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club",
+        "supermarket_fuel"
+      ],
+      "networkNotes": [
+        "Amex: excludes superstores, wholesale clubs, and supermarket/warehouse fuel stations."
       ]
     },
     {
@@ -2150,17 +2332,17 @@
       "welcomeBonusText": "$200 statement credit after $2k spend",
       "baseRate": 1,
       "categoryRates": {
-        "groceries": {
-          "rate": 3,
-          "annualCap": 6000,
-          "fallbackRate": 1
-        },
         "online_shopping": {
           "rate": 3,
           "annualCap": 6000,
           "fallbackRate": 1
         },
-        "gas": {
+        "supermarket": {
+          "rate": 3,
+          "annualCap": 6000,
+          "fallbackRate": 1
+        },
+        "gas_standalone": {
           "rate": 3,
           "annualCap": 6000,
           "fallbackRate": 1
@@ -2198,6 +2380,14 @@
         "3% cash back on US online retail purchases (up to $6k/yr)",
         "3% at US supermarkets & US gas stations",
         "$0 annual fee everyday earner"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club",
+        "supermarket_fuel"
+      ],
+      "networkNotes": [
+        "Amex: excludes superstores, wholesale clubs, and supermarket/warehouse fuel stations."
       ]
     },
     {
@@ -2235,6 +2425,9 @@
         "2x Membership Rewards on all purchases up to $50,000/yr (1x after)",
         "Unlocks Amex airline & hotel transfer partners with $0 annual fee",
         "Carries a 2.7% foreign transaction fee"
+      ],
+      "networkNotes": [
+        "Amex: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
       ]
     },
     {
@@ -2256,23 +2449,35 @@
       "welcomeBonusText": "$100 statement credit after $1k spend in 90 days",
       "baseRate": 1,
       "categoryRates": {
-        "groceries": {
+        "streaming": {
+          "rate": 3
+        },
+        "supermarket": {
           "rate": 5,
           "annualCap": 10000,
           "fallbackRate": 1
         },
-        "gas": {
+        "wholesale_club": {
           "rate": 3,
           "annualCap": 10000,
           "fallbackRate": 1
         },
-        "streaming": {
-          "rate": 3
+        "gas_standalone": {
+          "rate": 3,
+          "annualCap": 10000,
+          "fallbackRate": 1
+        },
+        "supermarket_fuel": {
+          "rate": 3,
+          "annualCap": 10000,
+          "fallbackRate": 1
         }
       },
       "sharedCapCategories": [
-        "groceries",
-        "gas"
+        "supermarket",
+        "wholesale_club",
+        "gas_standalone",
+        "supermarket_fuel"
       ],
       "sharedCapAnnual": 10000,
       "perks": {
@@ -2287,9 +2492,29 @@
       "cardGradient": "linear-gradient(135deg, #0C4A6E 0%, #0284C7 60%, #0369A1 100%)",
       "cardTextTone": "light",
       "highlights": [
-        "5% on groceries + 3% on gas/EV & wholesale clubs ($500/yr rewards cap combined)",
+        "5% on supermarkets + 3% on wholesale clubs (Costco/Sam's), gas & EV charging ($10k/yr combined cap)",
         "3% on streaming services & pharmacies (uncapped)",
         "$0 annual fee & 0% foreign transaction fee"
+      ],
+      "sharedPools": [
+        {
+          "id": "aaa-daily-10k-pool",
+          "label": "5% Supermarkets + 3% Wholesale Clubs & Gas ($10,000/yr combined)",
+          "categories": [
+            "supermarket",
+            "wholesale_club",
+            "gas_standalone",
+            "supermarket_fuel"
+          ],
+          "capAmount": 10000,
+          "period": "year"
+        }
+      ],
+      "excludedChannels": [
+        "superstore"
+      ],
+      "networkNotes": [
+        "Visa: accepted at Costco warehouses (3% wholesale club); Walmart Supercenter/Target earn 1% base safely modeled."
       ]
     },
     {
@@ -2311,18 +2536,23 @@
       "welcomeBonusText": "$100 statement credit after $1k spend in 90 days",
       "baseRate": 1,
       "categoryRates": {
-        "gas": {
-          "rate": 5,
-          "annualCap": 7000,
-          "fallbackRate": 1
-        },
         "travel": {
           "rate": 3
         },
         "dining": {
           "rate": 3
         },
-        "groceries": {
+        "gas_standalone": {
+          "rate": 5,
+          "annualCap": 7000,
+          "fallbackRate": 1
+        },
+        "supermarket_fuel": {
+          "rate": 5,
+          "annualCap": 7000,
+          "fallbackRate": 1
+        },
+        "supermarket": {
           "rate": 3
         }
       },
@@ -2341,6 +2571,27 @@
         "5% on gas & EV charging (up to $350/yr cash back = $7,000 spend)",
         "3% unlimited on travel, restaurants & grocery stores",
         "$0 annual fee & 0% foreign transaction fee"
+      ],
+      "sharedCapCategories": [
+        "gas_standalone",
+        "supermarket_fuel"
+      ],
+      "sharedCapAnnual": 7000,
+      "sharedPools": [
+        {
+          "id": "aaa-travel-gas-pool",
+          "label": "5% Gas Stations & Supermarket/Club Fuel ($7,000/yr combined)",
+          "categories": [
+            "gas_standalone",
+            "supermarket_fuel"
+          ],
+          "capAmount": 7000,
+          "period": "year"
+        }
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club"
       ]
     },
     {
@@ -2365,18 +2616,18 @@
         "travel": {
           "rate": 4
         },
-        "gas": {
+        "dining": {
+          "rate": 2
+        },
+        "streaming": {
+          "rate": 2
+        },
+        "gas_standalone": {
           "rate": 4,
           "annualCap": 4000,
           "fallbackRate": 1
         },
-        "dining": {
-          "rate": 2
-        },
-        "groceries": {
-          "rate": 2
-        },
-        "streaming": {
+        "supermarket": {
           "rate": 2
         }
       },
@@ -2408,6 +2659,11 @@
         "4x on travel (5x prepaid via U.S. Bank Travel Center) & 4x gas/EV ($1k/qtr cap)",
         "2x on dining, grocery stores & streaming services · 0% FTF",
         "4 free Priority Pass lounge visits/yr + $100 Global Entry/TSA PreCheck credit"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club",
+        "supermarket_fuel"
       ]
     },
     {
@@ -2441,8 +2697,8 @@
         }
       },
       "choiceBonusCategories": [
-        "groceries",
-        "gas",
+        "supermarket",
+        "gas_standalone",
         "dining"
       ],
       "choiceBonusRate": 2,
@@ -2466,6 +2722,23 @@
         "5% on two chosen categories ($2k/qtr combined cap) — e.g. TV/internet/streaming, phone, department stores, or home utilities",
         "2% on one everyday choice (groceries, gas/EV, or restaurants) · $0 annual fee",
         "3% foreign transaction fee (keep to US bills & retail)"
+      ],
+      "sharedPools": [
+        {
+          "id": "usbank-cash-plus-5x",
+          "label": "Two 5% Chosen Categories ($2,000/qtr = $8,000/yr combined)",
+          "categories": [
+            "streaming",
+            "online_shopping"
+          ],
+          "capAmount": 8000,
+          "period": "year"
+        }
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club",
+        "supermarket_fuel"
       ]
     },
     {
@@ -2489,19 +2762,25 @@
       "lastVerified": "Nov 2026",
       "baseRate": 1,
       "categoryRates": {
-        "groceries": {
-          "rate": 5,
-          "annualCap": 1500,
-          "fallbackRate": 1,
-          "isRotating": true
-        },
         "dining": {
           "rate": 5,
           "annualCap": 1500,
           "fallbackRate": 1,
           "isRotating": true
         },
-        "gas": {
+        "supermarket": {
+          "rate": 5,
+          "annualCap": 1500,
+          "fallbackRate": 1,
+          "isRotating": true
+        },
+        "gas_standalone": {
+          "rate": 5,
+          "annualCap": 1500,
+          "fallbackRate": 1,
+          "isRotating": true
+        },
+        "wholesale_club": {
           "rate": 5,
           "annualCap": 1500,
           "fallbackRate": 1,
@@ -2523,6 +2802,13 @@
         "5% rotating quarterly categories up to $1,500/qtr (groceries, dining, gas/EV, utilities)",
         "First-year Cashback Match automatically doubles every dollar earned in Year 1",
         "$0 annual fee & 0% foreign transaction fee"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "supermarket_fuel"
+      ],
+      "networkNotes": [
+        "Discover network: not accepted at U.S. Costco warehouses (5% wholesale club quarter applies to Sam's Club, BJ's & Costco.com)."
       ]
     },
     {
@@ -2563,6 +2849,9 @@
         "Unlimited 3% cash back when checking out via PayPal online",
         "Unlimited 1.5% cash back everywhere else Mastercard is accepted",
         "$0 annual fee (3% foreign transaction fee)"
+      ],
+      "networkNotes": [
+        "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
       ]
     },
     {
@@ -2641,6 +2930,9 @@
         "2.2% unlimited cash back with SoFi Plus direct deposit",
         "$0 annual fee & 0% foreign transaction fees",
         "Cell phone protection included"
+      ],
+      "networkNotes": [
+        "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
       ]
     },
     {
@@ -2668,7 +2960,7 @@
         "dining": {
           "rate": 3
         },
-        "groceries": {
+        "supermarket": {
           "rate": 2
         }
       },
@@ -2687,6 +2979,13 @@
         "3% dining & 2% groceries with $0 annual fee",
         "0% foreign transaction fees & cell phone protection",
         "Member-only SoFi checking/savings card"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club"
+      ],
+      "networkNotes": [
+        "Mastercard: not accepted at U.S. Costco warehouses."
       ]
     },
     {
@@ -2707,18 +3006,18 @@
       "welcomeBonusText": "No public sign-up bonus (annual Costco certificate)",
       "baseRate": 1,
       "categoryRates": {
-        "gas": {
-          "rate": 4,
-          "annualCap": 7000,
-          "fallbackRate": 1
-        },
         "dining": {
           "rate": 3
         },
         "travel": {
           "rate": 3
         },
-        "groceries": {
+        "gas_standalone": {
+          "rate": 4,
+          "annualCap": 7000,
+          "fallbackRate": 1
+        },
+        "wholesale_club": {
           "rate": 2
         }
       },
@@ -2734,9 +3033,17 @@
       "cardGradient": "linear-gradient(135deg, #1E293B 0%, #334155 55%, #B91C1C 100%)",
       "cardTextTone": "light",
       "highlights": [
-        "4% on eligible gas & EV charging (up to $7,000/yr)",
-        "3% on restaurants & eligible travel · 2% at Costco",
-        "$0 card annual fee & 0% foreign transaction fee"
+        "4% on eligible gas & EV charging (5% at Costco Gas) up to $7,000/yr combined",
+        "3% on restaurants & eligible travel · 2% at Costco & Costco.com",
+        "$0 card annual fee & 0% foreign transaction fee (requires Costco membership)"
+      ],
+      "excludedChannels": [
+        "supermarket",
+        "superstore",
+        "supermarket_fuel"
+      ],
+      "networkNotes": [
+        "Visa: 2% on Costco & Costco.com (4%–5% eligible gas/EV up to $7,000/yr; excludes supermarket gas & superstores)."
       ]
     },
     {
@@ -2763,10 +3070,10 @@
         "dining": {
           "rate": 2
         },
-        "gas": {
+        "travel": {
           "rate": 2
         },
-        "travel": {
+        "gas_standalone": {
           "rate": 2
         }
       },
@@ -2785,6 +3092,9 @@
         "5% back at Amazon.com, Amazon Fresh & Whole Foods Market",
         "2% at restaurants, gas stations & local transit",
         "0% foreign transaction fees ($0 card annual fee)"
+      ],
+      "excludedChannels": [
+        "supermarket_fuel"
       ]
     },
     {
@@ -2892,10 +3202,10 @@
         "dining": {
           "rate": 3
         },
-        "groceries": {
+        "supermarket": {
           "rate": 3
         },
-        "gas": {
+        "gas_standalone": {
           "rate": 3
         }
       },
@@ -2914,6 +3224,14 @@
         "Uncapped 3x on supermarkets, restaurants & food delivery, and gas/transit (1¢/pt)",
         "$0 annual fee & 0% foreign transaction fees",
         "Exclusive to Navy Federal Credit Union members (Amex network)"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club",
+        "supermarket_fuel"
+      ],
+      "networkNotes": [
+        "Amex network: not accepted at U.S. Costco warehouses."
       ]
     }
   ],
@@ -2925,10 +3243,22 @@
       "defaultMonthly": 400
     },
     {
-      "id": "groceries",
-      "label": "Groceries & Supermarkets",
-      "description": "Supermarkets and neighborhood grocery stores",
-      "defaultMonthly": 550
+      "id": "supermarket",
+      "label": "Supermarkets & Grocery Stores",
+      "description": "Traditional supermarkets (Whole Foods, Trader Joe's, Kroger, Safeway, Publix, Aldi)",
+      "defaultMonthly": 350
+    },
+    {
+      "id": "superstore",
+      "label": "Superstores & Big-Box",
+      "description": "Discount supercenters & general big-box (Walmart Supercenter, Target, Meijer)",
+      "defaultMonthly": 100
+    },
+    {
+      "id": "wholesale_club",
+      "label": "Wholesale Clubs",
+      "description": "Costco (Visa only in US warehouses), Sam's Club, and BJ's Wholesale",
+      "defaultMonthly": 100
     },
     {
       "id": "travel",
@@ -2937,10 +3267,16 @@
       "defaultMonthly": 200
     },
     {
-      "id": "gas",
-      "label": "Gas & EV Charging",
-      "description": "Fuel stations and public EV chargers",
-      "defaultMonthly": 150
+      "id": "gas_standalone",
+      "label": "Gas Stations & EV Charging",
+      "description": "Standalone fuel stations & public EV chargers (Shell, Chevron, Exxon, Superchargers)",
+      "defaultMonthly": 110
+    },
+    {
+      "id": "supermarket_fuel",
+      "label": "Supermarket & Club Gas Pumps",
+      "description": "Grocery & warehouse fuel pumps (Kroger Fuel, Safeway Gas, Costco Gas, Sam's Fuel)",
+      "defaultMonthly": 40
     },
     {
       "id": "streaming",
@@ -2951,7 +3287,7 @@
     {
       "id": "online_shopping",
       "label": "Online Retail & Drugstores",
-      "description": "E-commerce, pharmacies, and department stores",
+      "description": "E-commerce (Amazon, Target.com, Walmart.com), pharmacies, and department stores",
       "defaultMonthly": 250
     },
     {
@@ -2974,9 +3310,12 @@
       "summary": "High dining & rent with balanced travel",
       "monthly": {
         "dining": 650,
-        "groceries": 500,
+        "supermarket": 325,
+        "superstore": 75,
+        "wholesale_club": 100,
         "travel": 400,
-        "gas": 80,
+        "gas_standalone": 60,
+        "supermarket_fuel": 20,
         "streaming": 90,
         "online_shopping": 350,
         "rent": 2400,
@@ -2999,9 +3338,12 @@
       "summary": "Heavy flights, hotels, dining & 25% foreign spend",
       "monthly": {
         "dining": 850,
-        "groceries": 450,
+        "supermarket": 293,
+        "superstore": 68,
+        "wholesale_club": 89,
         "travel": 1400,
-        "gas": 120,
+        "gas_standalone": 90,
+        "supermarket_fuel": 30,
         "streaming": 120,
         "online_shopping": 450,
         "rent": 0,
@@ -3024,9 +3366,12 @@
       "summary": "High groceries, gas & general spend",
       "monthly": {
         "dining": 500,
-        "groceries": 1250,
+        "supermarket": 813,
+        "superstore": 188,
+        "wholesale_club": 249,
         "travel": 350,
-        "gas": 420,
+        "gas_standalone": 315,
+        "supermarket_fuel": 105,
         "streaming": 140,
         "online_shopping": 600,
         "rent": 0,
@@ -3049,9 +3394,12 @@
       "summary": "Modest everyday spend, cash-back mode & $0 annual fee cards only",
       "monthly": {
         "dining": 350,
-        "groceries": 450,
+        "supermarket": 293,
+        "superstore": 68,
+        "wholesale_club": 89,
         "travel": 150,
-        "gas": 180,
+        "gas_standalone": 135,
+        "supermarket_fuel": 45,
         "streaming": 60,
         "online_shopping": 250,
         "rent": 0,

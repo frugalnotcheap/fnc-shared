@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "lastVerified": "Nov 2026",
+  "issuers": [
+    {
+      "id": "chase",
+      "name": "Chase",
+      "shortName": "Chase",
+      "velocityRules": [
+        {
+          "id": "chase_5_24",
+          "name": "Chase 5/24 Rule",
+          "summary": "Applicants with 5 or more new personal credit cards across all issuers in the past 24 months are almost automatically declined.",
+          "maxNewCards": 5,
+          "windowDays": 730,
+          "scope": "all_issuers_personal",
+          "severity": "hard",
+          "businessCardsCountTowardLimit": false,
+          "appliesToBusinessCards": true
+        },
+        {
+          "id": "chase_2_30",
+          "name": "Chase 2/30 Pacing Rule",
+          "summary": "Wait at least 30 days between Chase personal applications (max 2 Chase cards in any 30-day rolling window).",
+          "maxNewCards": 2,
+          "windowDays": 30,
+          "scope": "same_issuer",
+          "severity": "soft"
+        }
+      ],
+      "productFamilies": [
+        {
+          "id": "chase_sapphire",
+          "name": "Sapphire Family",
+          "cardIds": ["chase-sapphire-preferred", "chase-sapphire-reserve"],
+          "maxSimultaneousHeld": 1,
+          "bonusCooldownMonths": 48,
+          "oncePerLifetime": false,
+          "summary": "You can hold only one Sapphire card at a time and must wait 48 months since your last Sapphire sign-up bonus to qualify for another."
+        },
+        {
+          "id": "chase_ink_cash_unlimited",
+          "name": "Chase Ink Business",
+          "cardIds": [
+            "chase-ink-business-preferred",
+            "chase-ink-business-cash",
+            "chase-ink-business-unlimited",
+            "chase-ink-business-premier"
+          ],
+          "bonusCooldownMonths": 24,
+          "oncePerLifetime": false,
+          "summary": "Wait at least 30–90 days between Ink business applications; Chase Ink accounts do not add to your personal 5/24 count, though you must be under 5/24 to be approved."
+        }
+      ]
+    },
+    {
+      "id": "american_express",
+      "name": "American Express",
+      "shortName": "Amex",
+      "velocityRules": [
+        {
+          "id": "amex_2_90",
+          "name": "Amex 2/90 Credit Card Rule",
+          "summary": "At most 2 Amex credit cards approved within any 90-day period (charge cards like Gold/Platinum follow separate underwriting limits).",
+          "maxNewCards": 2,
+          "windowDays": 90,
+          "scope": "same_issuer",
+          "severity": "hard"
+        },
+        {
+          "id": "amex_5_credit_limit",
+          "name": "Amex 5-Credit-Card Limit",
+          "summary": "Most cardmembers are capped at 5 Amex credit cards open simultaneously (Revolving cards such as BCP, BCE, and Blue Business Plus; Green/Gold/Platinum count separately).",
+          "maxHeldCreditCards": 5,
+          "scope": "same_issuer_credit_cards",
+          "severity": "hard"
+        }
+      ],
+      "productFamilies": [
+        {
+          "id": "amex_mr_charge_ladder",
+          "name": "Membership Rewards Green → Gold → Platinum Ladder",
+          "cardIds": ["amex-green", "amex-gold", "amex-platinum"],
+          "ladderOrder": ["amex-green", "amex-gold", "amex-platinum"],
+          "oncePerLifetime": true,
+          "summary": "Amex once-per-lifetime & family language: holding Platinum typically disqualifies Gold and Green bonuses, and holding Gold typically disqualifies Green bonuses."
+        },
+        {
+          "id": "amex_blue_cash_ladder",
+          "name": "Blue Cash Everyday → Preferred Ladder",
+          "cardIds": ["amex-blue-cash-everyday", "amex-blue-cash-preferred"],
+          "ladderOrder": ["amex-blue-cash-everyday", "amex-blue-cash-preferred"],
+          "oncePerLifetime": true,
+          "summary": "Amex once-per-lifetime rule plus family eligibility: opening Blue Cash Preferred first can make you ineligible for the Blue Cash Everyday welcome bonus."
+        },
+        {
+          "id": "amex_bbp_lifetime",
+          "name": "Amex Business Cards",
+          "cardIds": ["amex-blue-business-plus"],
+          "oncePerLifetime": true,
+          "summary": "Subject to Amex once-per-lifetime welcome bonus language unless targeted with a No Lifetime Language (NLL) offer; does not report to personal 5/24."
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "shortName": "Citi",
+      "velocityRules": [
+        {
+          "id": "citi_8_65",
+          "name": "Citi 8/65 Rule",
+          "summary": "You can apply for at most 1 Citi personal card every 8 days and at most 2 Citi cards every 65 days.",
+          "maxNewCards": 2,
+          "windowDays": 65,
+          "minDaysBetweenSameIssuer": 8,
+          "scope": "same_issuer",
+          "severity": "hard"
+        }
+      ],
+      "productFamilies": [
+        {
+          "id": "citi_thankyou_strata",
+          "name": "Citi ThankYou / Strata Family",
+          "cardIds": ["citi-strata-elite", "citi-strata-premier", "citi-strata"],
+          "bonusCooldownMonths": 48,
+          "oncePerLifetime": false,
+          "summary": "48-month welcome bonus cooldown applies on Strata Premier / Strata Elite; product changes within ThankYou cards reset or preserve clock rules carefully."
+        },
+        {
+          "id": "citi_costco_cobrand",
+          "name": "Costco Anywhere Visa Rules",
+          "cardIds": ["citi-costco-anywhere"],
+          "oncePerLifetime": false,
+          "summary": "Requires active paid Costco membership; rewards redeem annually as a Costco certificate and the card cannot be downgraded to Double Cash or Custom Cash."
+        }
+      ]
+    },
+    {
+      "id": "bank_of_america",
+      "name": "Bank of America",
+      "shortName": "BofA",
+      "velocityRules": [
+        {
+          "id": "bofa_2_3_4",
+          "name": "BofA 2/3/4 Rule",
+          "summary": "Bank of America approves at most 2 new BofA cards per 30 days, 3 per 12 months, and 4 per 24 months (plus strict 3/12 or 7/12 total-inquiry sensitivity across all banks).",
+          "maxNewCards": 3,
+          "windowDays": 365,
+          "shortWindowMaxCards": 2,
+          "shortWindowDays": 30,
+          "longWindowMaxCards": 4,
+          "longWindowDays": 730,
+          "scope": "same_issuer",
+          "severity": "hard"
+        }
+      ],
+      "productFamilies": [
+        {
+          "id": "bofa_preferred_rewards",
+          "name": "BofA Preferred Rewards Ecosystem",
+          "cardIds": [
+            "bofa-customized-cash",
+            "bofa-unlimited-cash",
+            "bofa-travel-rewards",
+            "bofa-premium-rewards",
+            "bofa-premium-rewards-elite"
+          ],
+          "oncePerLifetime": false,
+          "summary": "Holding $20k/$50k/$100k+ at BofA or Merrill boosts earn rates by 25%/50%/75%. Subject to 24-month bonus cooldown on identical Premium Rewards tiers."
+        }
+      ]
+    },
+    {
+      "id": "capital_one",
+      "name": "Capital One",
+      "shortName": "Capital One",
+      "velocityRules": [
+        {
+          "id": "c1_1_6",
+          "name": "Capital One 1/6 Rule",
+          "summary": "Typically limits approvals to 1 Capital One consumer card every 6 months (and inquiries hit all three credit bureaus).",
+          "maxNewCards": 1,
+          "windowDays": 180,
+          "scope": "same_issuer",
+          "severity": "hard"
+        }
+      ],
+      "productFamilies": [
+        {
+          "id": "c1_venture_savor",
+          "name": "Capital One Miles & Savor",
+          "cardIds": [
+            "capital-one-venture-x",
+            "capital-one-venture",
+            "capital-one-venture-one",
+            "capital-one-savor",
+            "capital-one-quicksilver"
+          ],
+          "bonusCooldownMonths": 48,
+          "oncePerLifetime": false,
+          "summary": "Capital One pulls all 3 credit bureaus and tends to decline high-velocity applicants with many recent accounts; 48-month welcome bonus cooldown applies to Venture tiers."
+        }
+      ]
+    },
+    {
+      "id": "wells_fargo",
+      "name": "Wells Fargo",
+      "shortName": "WF",
+      "velocityRules": [
+        {
+          "id": "wf_1_6",
+          "name": "Wells Fargo 1/6 Pacing",
+          "summary": "Wells Fargo generally restricts applicants to 1 new Wells Fargo credit card every 6 months.",
+          "maxNewCards": 1,
+          "windowDays": 180,
+          "scope": "same_issuer",
+          "severity": "soft"
+        }
+      ],
+      "productFamilies": [
+        {
+          "id": "wf_autograph_family",
+          "name": "Autograph / Active Cash / One Key",
+          "cardIds": [
+            "wells-fargo-autograph",
+            "wells-fargo-autograph-journey",
+            "wells-fargo-active-cash",
+            "wells-fargo-one-key"
+          ],
+          "bonusCooldownMonths": 15,
+          "oncePerLifetime": false,
+          "summary": "Welcome bonus eligibility typically requires 15+ months since opening another bonus-eligible Wells Fargo card in the same family; Autograph unlocks point transfers for Active Cash."
+        }
+      ]
+    },
+    {
+      "id": "us_bank",
+      "name": "U.S. Bank",
+      "shortName": "U.S. Bank",
+      "velocityRules": [
+        {
+          "id": "usbank_inquiry_sensitive",
+          "name": "U.S. Bank 0/6 – 1/12 Velocity Sensitivity",
+          "summary": "U.S. Bank heavily scrutinizes recent inquiries and new accounts; best approval odds with <= 1 new account in the past 6–12 months or an existing U.S. Bank deposit account.",
+          "maxNewCards": 2,
+          "windowDays": 365,
+          "scope": "all_issuers_personal",
+          "severity": "soft"
+        }
+      ],
+      "productFamilies": [
+        {
+          "id": "usbank_core",
+          "name": "U.S. Bank Altitude & Cash+",
+          "cardIds": ["usbank-altitude-connect", "usbank-cash-plus"],
+          "bonusCooldownMonths": 60,
+          "oncePerLifetime": false,
+          "summary": "Strict recent-inquiry underwriting; having a U.S. Bank checking or savings relationship noticeably improves approval odds."
+        }
+      ]
+    },
+    {
+      "id": "discover",
+      "name": "Discover",
+      "shortName": "Discover",
+      "velocityRules": [
+        {
+          "id": "discover_1_12",
+          "name": "Discover 1/12 & 2-Card Max",
+          "summary": "Discover allows holding up to 2 Discover cards total and requires your first Discover card to be open at least 12 months before applying for a second.",
+          "maxNewCards": 1,
+          "windowDays": 365,
+          "maxHeldCreditCards": 2,
+          "scope": "same_issuer",
+          "severity": "hard"
+        }
+      ],
+      "productFamilies": [
+        {
+          "id": "discover_it",
+          "name": "Discover it Cash Back",
+          "cardIds": ["discover-it-cash-back"],
+          "bonusCooldownMonths": 12,
+          "oncePerLifetime": false,
+          "summary": "Year-1 Cashback Match applies only to new Discover it accounts in their first 12 billing cycles; 5% rotating quarters must be activated quarterly."
+        }
+      ]
+    },
+    {
+      "id": "bilt",
+      "name": "Bilt",
+      "shortName": "Bilt",
+      "velocityRules": [
+        {
+          "id": "bilt_pacing",
+          "name": "Bilt / Cardless Single-Lineup Rule",
+          "summary": "Holders select one Bilt 2.0 tier (Blue, Obsidian, or Palladium); rent rewards require meeting everyday spend thresholds (25%–100% of rent for 0.5x–1.25x tiers).",
+          "maxHeldCreditCards": 1,
+          "scope": "same_issuer",
+          "severity": "hard"
+        }
+      ],
+      "productFamilies": [
+        {
+          "id": "bilt_2_0",
+          "name": "Bilt 2.0 Family",
+          "cardIds": ["bilt-blue", "bilt-obsidian", "bilt-palladium"],
+          "maxSimultaneousHeld": 1,
+          "oncePerLifetime": false,
+          "summary": "Only one active Bilt 2.0 card tier can typically be held per primary member; fee-free US rent ACH rewards apply only to U.S. residential leases."
+        }
+      ]
+    },
+    {
+      "id": "aaa_comenity",
+      "name": "AAA / Comenity",
+      "shortName": "AAA",
+      "velocityRules": [
+        {
+          "id": "aaa_advantage_single",
+          "name": "AAA Advantage Single-Card Rule",
+          "summary": "Comenity typically limits applicants to one AAA Advantage Visa variant (Daily Advantage OR Travel Advantage) at a time.",
+          "maxHeldCreditCards": 1,
+          "scope": "same_issuer",
+          "severity": "soft"
+        }
+      ],
+      "productFamilies": [
+        {
+          "id": "aaa_advantage",
+          "name": "AAA Advantage Visa Family",
+          "cardIds": ["aaa-daily-advantage", "aaa-travel-advantage"],
+          "maxSimultaneousHeld": 1,
+          "oncePerLifetime": false,
+          "summary": "Regional AAA club availability varies by ZIP code; note the $10,000/yr combined cap (5% supermarkets, 3% wholesale clubs & gas) on Daily Advantage vs $7,000/yr 5% gas cap on Travel Advantage."
+        }
+      ]
+    }
+  ]
+}

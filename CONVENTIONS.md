@@ -78,11 +78,30 @@ Stale-While-Revalidate dataset loader with instant cache-busting.
 
 ---
 
+## Ecosystem Scope, Ownership & Ingestion Workflow
+
+`fnc-shared` is strictly a **pure static reference data and cross-app schema repository**:
+
+- **No calculation engines:** Do not add `retirementEngine.js`, `cardOptimizerEngine.js`, `solver.ts`, or any app-specific computation/simulation logic to `fnc-shared`. All calculation engines remain local to `fnc-retirement-engine`, `fnc-cardimizer`, and `fnc-oracle`.
+- **Zero runtime dependencies:** Keep `package.json` free of `"dependencies"` and keep `bun.lock` / `bun.lockb` excluded (`bunfig.toml` + `.gitignore`) for clean jsDelivr CDN and GitHub tarball (`npm update fnc-shared --package-lock-only`) consumption.
+
+### Dataset Ownership
+
+| Dataset(s) | Owning App |
+|---|---|
+| `cards.json` (and future `issuers.json`, `mcc-lookup.json`) | `fnc-cardimizer` |
+| `historical-returns.json`, `federal-tax-laws.json`, `state-tax-laws.json` | `fnc-retirement-engine` |
+| `fnc-profile.v1.json` (`src/schema.js`) | Cross-app (`fnc-oracle`, `fnc-retirement-engine`, `fnc-cardimizer`) |
+
+Owning apps build and validate dataset updates locally, stage them in their `/export-to-shared/` folder alongside `EXPORT_MANIFEST.json`, and migrate them manually into `fnc-shared/data/` while preserving backward-compatible schemas and updating `data/manifest.json`.
+
+---
+
 ## Shared Datasets (`data/*.json`)
 
 All datasets live in `data/` alongside `data/manifest.json` and include `"schemaVersion": 1` at the top level:
 
-- **`data/cards.json`**: Credit card catalog (`{ schemaVersion, lastVerified, cards: Card[] }`). Each card includes `id`, `name`, `issuer`, `network`, `ecosystem`, `rewardUnit`, `standaloneCpp`, `pooledCpp`, `annualFee`, `foreignTransactionFeePct`, `welcomeBonusValue`, `welcomeBonusText`, `baseRate`, `categoryRates`, `perks`, `cardGradient`, `cardTextTone`, and `highlights`.
+- **`data/cards.json`**: Credit card catalog (`{ schemaVersion, lastVerified, cards: Card[] }`). Each card includes `id`, `name`, `issuer`, `network`, `ecosystem`, `rewardUnit`, `standaloneCpp`, `pooledCpp`, `annualFee`, `foreignTransactionFeePct`, `welcomeBonusValue`, `welcomeBonusText`, `baseRate`, `categoryRates`, `perks`, `cardGradient`, `cardTextTone`, and `highlights`. (Future card-ecosystem reference datasets such as `issuers.json` and `mcc-lookup.json` follow the same `schemaVersion` + `data/manifest.json` convention.)
 - **`data/historical-returns.json`**: Historical market return series (`{ schemaVersion, dataset, period, checksum, historicalDatasets, annualTuples }`). `annualTuples` holds `[year, stock, bond, cash, inflation]` rows; `historicalDatasets` holds named stress-test windows (`1929`, `1973`, `2000`, `2008`, `2022`).
 - **`data/federal-tax-laws.json`**: Federal tax parameters by year (`{ schemaVersion, dataset, lawsByYear: Record<Year, FederalTaxLaw> }`), including `brackets`, `standardDeductions`, `ltcg`, `irmaaThresholds`, `contribLimits`, `hsaLimits`, `aca`, `niit`, `rmdTable`, and `indexing`.
 - **`data/state-tax-laws.json`**: U.S. state tax rules (`{ schemaVersion, dataset, asOfYear, states: Record<StateCode, StateTaxLaw> }`), including `type` (`none` | `flat` | `progressive`), `brackets`, `standardDeduction`, `personalExemption`, `ssTaxation`, `retirementIncomeExclusion`, `estateTax`, and `inheritanceTax`.

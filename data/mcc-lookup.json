@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "lastVerified": "Nov 2026",
+  "entries": [
+    {
+      "id": "costco-warehouse",
+      "merchant": "Costco Wholesale (U.S. Warehouse)",
+      "aliases": ["costco", "costco wholesale", "costco warehouse"],
+      "mcc": "5300",
+      "mccDescription": "Wholesale Clubs",
+      "spendChannel": "wholesale_club",
+      "requiredNetworks": ["Visa"],
+      "overrideWarning": "U.S. Costco warehouses accept Visa only in-store (Mastercard, Amex & Discover are declined at the register). Standard 3x–6x supermarket cards earn 1x base or are not accepted.",
+      "recommendedCardIds": ["aaa-daily-advantage", "bofa-customized-cash", "citi-costco-anywhere", "capital-one-venture-x", "wells-fargo-active-cash", "robinhood-gold-card"]
+    },
+    {
+      "id": "costco-com",
+      "merchant": "Costco.com (Online)",
+      "aliases": ["costco.com", "costco online"],
+      "mcc": "5300",
+      "mccDescription": "Wholesale Clubs (E-Commerce)",
+      "spendChannel": "wholesale_club",
+      "requiredNetworks": ["Visa", "Mastercard", "Discover"],
+      "overrideWarning": "Costco.com codes as Wholesale Club (MCC 5300) and accepts Visa, Mastercard & Discover online (Amex not accepted). Counts for BofA 2% Wholesale Clubs (and sometimes 3% Online Shopping depending on merchant coding).",
+      "recommendedCardIds": ["aaa-daily-advantage", "bofa-customized-cash", "citi-costco-anywhere", "citi-double-cash", "discover-it-cash-back"]
+    },
+    {
+      "id": "costco-gas",
+      "merchant": "Costco Gas",
+      "aliases": ["costco gas", "costco fuel"],
+      "mcc": "5542",
+      "mccDescription": "Automated Fuel Dispenser (Warehouse Club)",
+      "spendChannel": "gas_standalone",
+      "requiredNetworks": ["Visa"],
+      "overrideWarning": "Costco Gas accepts Visa only at U.S. pumps and usually codes MCC 5542 Automated Fuel Dispenser—earning 5% on Costco Anywhere Visa and 3% on AAA Daily Advantage (or 5% on AAA Travel Advantage), while Amex & Mastercard cards are not accepted at the pump.",
+      "recommendedCardIds": ["aaa-travel-advantage", "citi-costco-anywhere", "usbank-altitude-connect", "wells-fargo-autograph", "aaa-daily-advantage"]
+    },
+    {
+      "id": "sams-club",
+      "merchant": "Sam's Club Warehouse",
+      "aliases": ["sams club", "sam's club", "sams"],
+      "mcc": "5300",
+      "mccDescription": "Wholesale Clubs",
+      "spendChannel": "wholesale_club",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Accepts all 4 major card networks, but codes as MCC 5300 Wholesale Club—excluded from Amex Gold 4x, Amex BCP 6%, Savor 3%, and Citi Strata 3x supermarket bonuses.",
+      "recommendedCardIds": ["aaa-daily-advantage", "bofa-customized-cash", "discover-it-cash-back", "citi-double-cash", "capital-one-venture-x"]
+    },
+    {
+      "id": "bjs-wholesale",
+      "merchant": "BJ's Wholesale Club",
+      "aliases": ["bjs", "bj's wholesale", "bj's"],
+      "mcc": "5300",
+      "mccDescription": "Wholesale Clubs",
+      "spendChannel": "wholesale_club",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Codes as MCC 5300 Wholesale Club; excluded from standard U.S. Supermarket multipliers.",
+      "recommendedCardIds": ["aaa-daily-advantage", "bofa-customized-cash", "discover-it-cash-back", "capital-one-venture-x"]
+    },
+    {
+      "id": "walmart-supercenter",
+      "merchant": "Walmart Supercenter (In-Store)",
+      "aliases": ["walmart", "walmart supercenter", "wal-mart"],
+      "mcc": "5310",
+      "mccDescription": "Discount Stores / Supercenters",
+      "spendChannel": "superstore",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Walmart Supercenters code as Discount Store / Superstore (MCC 5310/5411 discount-flagged) and are explicitly excluded by Amex Gold 4x, Amex BCP 6%, Savor 3%, and Citi 3x grocery categories—use a flat 2%+ catch-all card.",
+      "recommendedCardIds": ["robinhood-gold-card", "sofi-unlimited-2", "capital-one-venture-x", "citi-double-cash", "wells-fargo-active-cash"]
+    },
+    {
+      "id": "walmart-neighborhood-market",
+      "merchant": "Walmart Neighborhood Market",
+      "aliases": ["walmart neighborhood", "neighborhood market"],
+      "mcc": "5411",
+      "mccDescription": "Grocery Stores & Supermarkets",
+      "spendChannel": "supermarket",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Unlike Walmart Supercenters, standalone Walmart Neighborhood Markets typically code as MCC 5411 Grocery—often earning supermarket multipliers on Chase, Capital One, Citi, and AAA (note Amex still excludes Walmart).",
+      "recommendedCardIds": ["aaa-daily-advantage", "citi-strata-premier", "capital-one-savor", "chase-freedom-flex"]
+    },
+    {
+      "id": "walmart-com",
+      "merchant": "Walmart.com / Walmart Pickup Online",
+      "aliases": ["walmart.com", "walmart online"],
+      "mcc": "5310",
+      "mccDescription": "Discount Stores (E-Commerce)",
+      "spendChannel": "online_shopping",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Orders checked out online at Walmart.com typically qualify for 3% Online Retail categories (BofA Customized Cash Online Shopping & Amex Blue Cash Everyday Online Retail, subject to Walmart exclusions on some issuers—check PayPal/Apple Pay fallback).",
+      "recommendedCardIds": ["bofa-customized-cash", "paypal-cashback-mastercard", "robinhood-gold-card", "capital-one-venture-x"]
+    },
+    {
+      "id": "target-store",
+      "merchant": "Target Store (In-Store)",
+      "aliases": ["target", "target store", "super target"],
+      "mcc": "5310",
+      "mccDescription": "Discount Stores / Superstores",
+      "spendChannel": "superstore",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Target and SuperTarget explicitly code as Discount Stores (MCC 5310) and are excluded from all standard U.S. Supermarket card multipliers. Pair a 2%+ flat card or Target Circle Card (5% off).",
+      "recommendedCardIds": ["robinhood-gold-card", "sofi-unlimited-2", "capital-one-venture-x", "citi-double-cash", "wells-fargo-active-cash"]
+    },
+    {
+      "id": "target-com",
+      "merchant": "Target.com (Online)",
+      "aliases": ["target.com", "target online"],
+      "mcc": "5310",
+      "mccDescription": "Discount Stores (E-Commerce)",
+      "spendChannel": "online_shopping",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Target.com online purchases generally qualify for BofA Customized Cash 3% Online Shopping and Amex Blue Cash Everyday 3% U.S. Online Retail.",
+      "recommendedCardIds": ["bofa-customized-cash", "amex-blue-cash-everyday", "paypal-cashback-mastercard", "capital-one-venture-x"]
+    },
+    {
+      "id": "supermarket-traditional",
+      "merchant": "Traditional Supermarkets (Kroger, Safeway, Publix, Trader Joe's, Aldi, Wegmans, H-E-B)",
+      "aliases": ["kroger", "safeway", "publix", "trader joes", "trader joe's", "aldi", "wegmans", "heb", "h-e-b", "sprouts", "albertsons", "supermarket", "grocery", "5411"],
+      "mcc": "5411",
+      "mccDescription": "Grocery Stores & Supermarkets",
+      "spendChannel": "supermarket",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "recommendedCardIds": ["amex-blue-cash-preferred", "amex-gold", "aaa-daily-advantage", "citi-strata-premier", "capital-one-savor"]
+    },
+    {
+      "id": "whole-foods",
+      "merchant": "Whole Foods Market",
+      "aliases": ["whole foods", "whole foods market", "amazon fresh"],
+      "mcc": "5411",
+      "mccDescription": "Grocery Stores & Supermarkets (Amazon Subsidiary)",
+      "spendChannel": "supermarket",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Codes as MCC 5411 Supermarket (earns 4x Amex Gold / 6% Amex BCP / 5% AAA Daily), PLUS Chase Prime Visa explicitly earns uncapped 5% cash back at Whole Foods & Amazon Fresh.",
+      "recommendedCardIds": ["amex-blue-cash-preferred", "amex-gold", "chase-prime-visa", "aaa-daily-advantage"]
+    },
+    {
+      "id": "supermarket-fuel",
+      "merchant": "Supermarket Fuel Pumps (Kroger Fuel, Safeway Gas, Giant Fuel, Sam's Fuel)",
+      "aliases": ["kroger fuel", "safeway gas", "giant fuel", "meijer gas", "sams fuel", "sam's club gas", "supermarket gas", "grocery gas"],
+      "mcc": "5541",
+      "mccDescription": "Service Stations (Supermarket / Club Co-Located)",
+      "spendChannel": "supermarket_fuel",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Amex (BCP/BCE 3%), Citi (Strata Premier/Costco Anywhere 4%), and U.S. Bank exclude gasoline purchased at supermarkets, superstores, and warehouse clubs on gas multipliers—AAA Travel (5%), AAA Daily (3%), or a flat 2%+ Visa avoid this trap.",
+      "recommendedCardIds": ["aaa-travel-advantage", "aaa-daily-advantage", "chase-ihg-premier", "chase-sapphire-preferred", "robinhood-gold-card"]
+    },
+    {
+      "id": "gas-standalone",
+      "merchant": "Standalone Gas Stations (Shell, Chevron, ExxonMobil, BP, Sunoco, Wawa)",
+      "aliases": ["shell", "chevron", "exxon", "mobil", "bp", "sunoco", "texaco", "wawa", "sheetz", "gas station", "5541", "5542"],
+      "mcc": "5541",
+      "mccDescription": "Service Stations & Automated Fuel Dispensers",
+      "spendChannel": "gas_standalone",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Buying snacks inside a convenience store can code MCC 5499 instead of MCC 5542 pay-at-the-pump; pay at the pump to guarantee Gas Station bonus rates.",
+      "recommendedCardIds": ["aaa-travel-advantage", "citi-costco-anywhere", "usbank-altitude-connect", "wells-fargo-autograph", "citi-strata-premier"]
+    },
+    {
+      "id": "ev-charging",
+      "merchant": "Public EV Charging (Tesla Supercharger, Electrify America, EVgo, ChargePoint)",
+      "aliases": ["ev", "ev charging", "tesla supercharger", "supercharger", "electrify america", "evgo", "chargepoint", "5552"],
+      "mcc": "5552",
+      "mccDescription": "Electric Vehicle Charging Stations",
+      "spendChannel": "gas_standalone",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "MCC 5552 is recognized alongside Gas Stations on most modern Gas & EV cards (Citi Strata, Costco Anywhere Visa, Wells Fargo Autograph, U.S. Bank Altitude Connect, AAA Travel Advantage).",
+      "recommendedCardIds": ["aaa-travel-advantage", "citi-costco-anywhere", "usbank-altitude-connect", "wells-fargo-autograph", "citi-strata"]
+    },
+    {
+      "id": "restaurants-dining",
+      "merchant": "Restaurants, Cafes & Food Delivery (DoorDash, Uber Eats, Starbucks, Chipotle)",
+      "aliases": ["restaurant", "dining", "cafe", "coffee", "starbucks", "doordash", "uber eats", "grubhub", "5812", "5814"],
+      "mcc": "5812",
+      "mccDescription": "Eating Places, Restaurants & Fast Food (5812 / 5814)",
+      "spendChannel": "dining",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Third-party food delivery generally earns dining rates; standalone bakeries or hotel lobby cafes sometimes code as MCC 5462/7011 instead of 5812.",
+      "recommendedCardIds": ["amex-gold", "citi-strata-elite", "chase-sapphire-preferred", "capital-one-savor", "bilt-obsidian"]
+    },
+    {
+      "id": "airlines-hotels-transit",
+      "merchant": "Airlines, Hotels, Rideshare & Transit (Delta, United, Marriott, Hyatt, Uber, Lyft)",
+      "aliases": ["airline", "flight", "hotel", "uber", "lyft", "transit", "airbnb", "expedia", "4511", "7011", "4121"],
+      "mcc": "4511",
+      "mccDescription": "Airlines (4511), Lodging (7011) & Transit (4111/4121)",
+      "spendChannel": "travel",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Booking directly with airlines/hotels vs issuer travel portals changes earn rates (e.g., Amex Platinum 5x direct flights vs Venture X 2x general / 5x-10x portal) and primary CDW rental coverage matters abroad.",
+      "recommendedCardIds": ["amex-platinum", "chase-sapphire-reserve", "wells-fargo-autograph-journey", "usbank-altitude-connect", "capital-one-venture-x"]
+    },
+    {
+      "id": "streaming-telecom",
+      "merchant": "Streaming, Wireless & Internet (Netflix, Spotify, Verizon, AT&T, Comcast)",
+      "aliases": ["netflix", "spotify", "hulu", "disney", "youtube", "verizon", "att", "t-mobile", "comcast", "xfinity", "streaming", "4899", "4814"],
+      "mcc": "4899",
+      "mccDescription": "Cable, Satellite, Streaming & Telecom (4899 / 4814)",
+      "spendChannel": "streaming",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Amex BCP 6% covers select U.S. streaming subscriptions (not cell phone bills), whereas Chase Ink Cash 5% covers phone, internet & cable services.",
+      "recommendedCardIds": ["amex-blue-cash-preferred", "chase-ink-business-cash", "usbank-cash-plus", "capital-one-savor", "wells-fargo-autograph"]
+    },
+    {
+      "id": "amazon-online-drugstore",
+      "merchant": "Amazon.com, Online Retail & Drugstores (CVS, Walgreens, Best Buy)",
+      "aliases": ["amazon", "amzn", "best buy", "cvs", "walgreens", "drugstore", "pharmacy", "5912", "5942", "5999"],
+      "mcc": "5999",
+      "mccDescription": "E-Commerce Retail (5942/5999) & Drug Stores/Pharmacies (5912)",
+      "spendChannel": "online_shopping",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Drugstores (MCC 5912) trigger 3x on Chase Freedom Unlimited / Freedom Flex and 3% on AAA Daily Advantage; general online retail triggers 3% on BofA Customized Cash & Amex BCE, and 5% at Amazon on Prime Visa.",
+      "recommendedCardIds": ["chase-prime-visa", "usbank-cash-plus", "bofa-customized-cash", "amex-blue-cash-everyday", "paypal-cashback-mastercard"]
+    },
+    {
+      "id": "rent-housing",
+      "merchant": "Monthly Apartment Rent & Residential Lease",
+      "aliases": ["rent", "apartment", "lease", "bilt", "6513"],
+      "mcc": "6513",
+      "mccDescription": "Real Estate Agents & Managers — Rentals (MCC 6513)",
+      "spendChannel": "rent",
+      "requiredNetworks": ["Mastercard"],
+      "overrideWarning": "Most landlords charge a 2.5%–3% card processing surcharge unless paid through Bilt fee-free ACH on a U.S. lease (0.5x–1.25x tiered Bilt 2.0 points).",
+      "recommendedCardIds": ["bilt-blue", "bilt-obsidian", "bilt-palladium"]
+    }
+  ]
+}
