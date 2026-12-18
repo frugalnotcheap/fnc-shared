@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastVerified": "Nov 2026",
+  "lastVerified": "Dec 2026",
   "cards": [
     {
       "id": "chase-sapphire-preferred",
@@ -14,6 +14,7 @@
       "isTransferEnabler": true,
       "annualFee": 95,
       "foreignTransactionFeePct": 0,
+      "lastVerified": "Dec 2026",
       "welcomeBonusValue": 900,
       "welcomeBonusText": "60,000+ Ultimate Rewards pts after $4k spend",
       "baseRate": 1,
@@ -52,6 +53,17 @@
             "annualValue": 100,
             "categoryTag": "hotel",
             "notes": "Annual hotel stay booked through Chase Travel"
+          },
+          {
+            "id": "csp-ge",
+            "label": "Global Entry / TSA PreCheck / NEXUS",
+            "cadence": "multi_year",
+            "resetBasis": "calendar",
+            "periodAmount": 120,
+            "annualValue": 30,
+            "cycleYears": 4,
+            "categoryTag": "security",
+            "notes": "Up to $120 statement credit once every 4 years (added June 2026)"
           }
         ],
         "hasPrimaryRentalCdw": true,
@@ -61,9 +73,9 @@
       "cardGradient": "linear-gradient(135deg, #0F2B5B 0%, #1D4ED8 65%, #1E3A8A 100%)",
       "cardTextTone": "light",
       "highlights": [
-        "3x dining, gas & EV charging, online groceries & select streaming",
-        "5x Chase Travel, 3x vacation rentals, 2x general travel · 0% FTF",
-        "$100 annual Chase Travel hotel credit & Primary rental CDW"
+        "3x dining, gas & EV charging, vacation rentals, online groceries & select streaming",
+        "5x Chase Travel, 2x general travel · 0% FTF (new Hyatt transfers 4:3 eff. Oct 2026)",
+        "$100/yr Chase Travel hotel credit, $120 Global Entry credit & Primary rental CDW"
       ]
     },
     {
@@ -97,7 +109,8 @@
           "$500 The Edit Hotel Credit ($250 semi-annually)",
           "$300 Exclusive Tables Dining Credit",
           "$300 StubHub Credit",
-          "$120 Lyft + $120 Peloton + Apple TV+/Music"
+          "$120 Lyft + $120 Peloton + Apple TV+/Music",
+          "$120 Global Entry / TSA PreCheck / NEXUS Credit"
         ],
         "hotelCreditAnnual": 500,
         "creditBreakdown": {
@@ -330,8 +343,10 @@
       "standaloneCpp": 1.25,
       "pooledCpp": 1.85,
       "isTransferEnabler": true,
+      "isBusinessCard": true,
       "annualFee": 95,
       "foreignTransactionFeePct": 0,
+      "lastVerified": "Dec 2026",
       "welcomeBonusValue": 1350,
       "welcomeBonusText": "90,000 Ultimate Rewards pts after $8k spend",
       "baseRate": 1,
@@ -360,7 +375,7 @@
       "cardTextTone": "light",
       "highlights": [
         "3x on travel, shipping, internet, cable & phone services",
-        "Enables 1:1 Ultimate Rewards airline/hotel transfers",
+        "Enables Ultimate Rewards airline/hotel transfers (Hyatt 4:3 eff. Oct 2026; others 1:1)",
         "Cell phone protection + primary rental CDW + 0% FTF"
       ]
     },
@@ -373,6 +388,7 @@
       "rewardUnit": "points",
       "standaloneCpp": 1,
       "pooledCpp": 1.85,
+      "isBusinessCard": true,
       "annualFee": 0,
       "foreignTransactionFeePct": 3,
       "welcomeBonusValue": 750,
@@ -445,6 +461,7 @@
       "rewardUnit": "points",
       "standaloneCpp": 1,
       "pooledCpp": 1.85,
+      "isBusinessCard": true,
       "annualFee": 0,
       "foreignTransactionFeePct": 3,
       "welcomeBonusValue": 750,
@@ -670,7 +687,7 @@
       "pooledCpp": 0.55,
       "annualFee": 150,
       "foreignTransactionFeePct": 0,
-      "lastVerified": "Nov 2026",
+      "lastVerified": "Dec 2026",
       "welcomeBonusValue": 825,
       "welcomeBonusText": "Up to 150,000+ IHG Bonus Points after $3k–$4k spend",
       "baseRate": 3,
@@ -693,25 +710,37 @@
       },
       "perks": {
         "loungeTier": "none",
-        "statementCreditsAnnual": 0,
+        "statementCreditsAnnual": 100,
         "statementCreditsList": [
-          "Annual Anniversary Free Night Award (up to 40,000 pts)",
+          "Annual Anniversary Free Night Award (up to 50,000 pts)",
+          "$100 Annual Airline Statement Credit",
           "Global Entry / TSA PreCheck credit ($120 every 4 yrs)"
         ],
         "hotelCreditAnnual": 150,
         "creditBreakdown": {
+          "broadTravel": 100,
           "portalHotel": 150
         },
         "recurringBenefits": [
           {
             "id": "ihg-fna",
-            "label": "40,000-pt Anniversary Free Night",
+            "label": "50,000-pt Anniversary Free Night",
             "cadence": "annual",
             "resetBasis": "anniversary",
             "periodAmount": 150,
             "annualValue": 150,
             "categoryTag": "hotel",
-            "notes": "Issued after cardmember anniversary; eligible to top off"
+            "notes": "Issued after cardmember anniversary (up to 50,000 pts); eligible to top off"
+          },
+          {
+            "id": "ihg-airline",
+            "label": "Annual Airline Statement Credit",
+            "cadence": "annual",
+            "resetBasis": "calendar",
+            "periodAmount": 100,
+            "annualValue": 100,
+            "categoryTag": "airline",
+            "notes": "Up to $100/calendar year in eligible airline statement credits"
           },
           {
             "id": "ihg-ge",
@@ -733,8 +762,8 @@
       "cardTextTone": "light",
       "highlights": [
         "10x at IHG hotels + 5x travel, dining, groceries & gas + 3x base IHG pts (~0.55¢/pt)",
-        "Annual 40k-pt Anniversary Free Night Award + Fourth Night Free on award stays",
-        "Updated $150 annual fee · 0% foreign transaction fees"
+        "Annual 50k-pt Anniversary Free Night Award + $100 annual airline credit + Fourth Night Free",
+        "$150 annual fee · 0% foreign transaction fees"
       ],
       "excludedChannels": [
         "superstore",
@@ -753,6 +782,7 @@
       "rewardUnit": "cashback",
       "standaloneCpp": 1,
       "pooledCpp": 1,
+      "isBusinessCard": true,
       "annualFee": 195,
       "foreignTransactionFeePct": 0,
       "lastVerified": "Nov 2026",
@@ -792,6 +822,7 @@
       "pooledCpp": 1,
       "annualFee": 0,
       "foreignTransactionFeePct": 3,
+      "lastVerified": "Dec 2026",
       "welcomeBonusValue": 200,
       "welcomeBonusText": "$200 online cash rewards bonus after $1k spend",
       "baseRate": 1,
@@ -838,7 +869,7 @@
       "highlights": [
         "3% in your choice of category (online shopping, dining, travel, or standalone gas/EV)",
         "2% at supermarkets & wholesale clubs including Costco (shares $2,500/qtr = $10k/yr combined cap)",
-        "$0 annual fee (boostable up to 50%–75% via BofA Rewards honors tiers)"
+        "$0 annual fee (boosts +10% Member to +50% Preferred Honors $100k+ & +75% Premier $1M+)"
       ],
       "sharedPools": [
         {
@@ -875,6 +906,7 @@
       "pooledCpp": 1,
       "annualFee": 0,
       "foreignTransactionFeePct": 3,
+      "lastVerified": "Dec 2026",
       "welcomeBonusValue": 200,
       "welcomeBonusText": "$200 online cash rewards bonus after $1k spend",
       "baseRate": 1.5,
@@ -892,7 +924,7 @@
       "cardTextTone": "light",
       "highlights": [
         "Unlimited 1.5% cash back on all purchases",
-        "Scales up to 2.25%–2.62% flat with BofA Rewards Honors tiers",
+        "Scales from 1.65% (Member) to 2.25% (Preferred Honors $100k+) & 2.62% (Premier $1M+)",
         "$0 annual fee"
       ]
     },
@@ -1190,6 +1222,7 @@
       "isTransferEnabler": true,
       "annualFee": 595,
       "foreignTransactionFeePct": 0,
+      "lastVerified": "Dec 2026",
       "welcomeBonusValue": 1300,
       "welcomeBonusText": "80,000+ ThankYou pts after spend",
       "baseRate": 1.5,
@@ -1245,6 +1278,17 @@
             "annualValue": 200,
             "categoryTag": "shopping",
             "notes": "Up to $200/yr across 2 chosen brands (AA, Best Buy, Live Nation, etc.)"
+          },
+          {
+            "id": "strata-elite-ge",
+            "label": "Global Entry / TSA PreCheck Credit",
+            "cadence": "multi_year",
+            "resetBasis": "calendar",
+            "periodAmount": 120,
+            "annualValue": 30,
+            "cycleYears": 4,
+            "categoryTag": "security",
+            "notes": "Up to $120 statement credit once every 4 years"
           }
         ],
         "hasPrimaryRentalCdw": false,
@@ -1255,7 +1299,7 @@
       "cardTextTone": "light",
       "highlights": [
         "6x Citi Nights dining (Fri/Sat eve) · 3x dining · 1.5x catch-all · 0% FTF",
-        "$300 Citi Travel hotel + $200 Blacklane + $200 Splurge credits",
+        "$300 Citi Travel hotel + $200 Blacklane + $200 Splurge + $120 Global Entry credits",
         "Priority Pass Select + 4 American Airlines Admirals Club passes"
       ],
       "networkNotes": [
@@ -1330,6 +1374,7 @@
       "isTransferEnabler": true,
       "annualFee": 395,
       "foreignTransactionFeePct": 0,
+      "lastVerified": "Dec 2026",
       "welcomeBonusValue": 1200,
       "welcomeBonusText": "75,000 Venture miles after $4k spend",
       "baseRate": 2,
@@ -1391,7 +1436,7 @@
       "highlights": [
         "2x miles on every single purchase · 0% foreign transaction fee",
         "$300 travel portal credit + 10k anniversary miles offset the $395 fee",
-        "Capital One Lounges, Priority Pass & Primary Rental CDW"
+        "Capital One Lounges, Priority Pass (no free guests under $75k spend eff. Feb 2026) & Primary CDW"
       ]
     },
     {
@@ -1950,6 +1995,7 @@
       "standaloneCpp": 1,
       "pooledCpp": 1.75,
       "isTransferEnabler": true,
+      "isChargeCard": true,
       "annualFee": 325,
       "foreignTransactionFeePct": 0,
       "welcomeBonusValue": 1050,
@@ -2054,8 +2100,10 @@
       "standaloneCpp": 1,
       "pooledCpp": 1.75,
       "isTransferEnabler": true,
+      "isChargeCard": true,
       "annualFee": 895,
       "foreignTransactionFeePct": 0,
+      "lastVerified": "Dec 2026",
       "welcomeBonusValue": 1500,
       "welcomeBonusText": "80,000+ Membership Rewards pts after $8k spend",
       "baseRate": 1,
@@ -2066,7 +2114,7 @@
       },
       "perks": {
         "loungeTier": "full",
-        "statementCreditsAnnual": 1764,
+        "statementCreditsAnnual": 1964,
         "statementCreditsList": [
           "$600 Hotel Credit (FHR/THC $300 semi-annually)",
           "$400 Resy Dining Credit",
@@ -2074,14 +2122,16 @@
           "$300 Lululemon Credit ($75/qtr)",
           "$200 Airline Incidental Credit",
           "$200 Uber Cash",
-          "$209 CLEAR+ & $155 Walmart+ Credits"
+          "$200 Oura Ring Hardware Credit",
+          "$209 CLEAR+ & $155 Walmart+ Credits",
+          "$120 Global Entry / TSA PreCheck Credit"
         ],
         "hotelCreditAnnual": 600,
         "creditBreakdown": {
           "portalHotel": 600,
           "airlineIncidental": 200,
           "diningRideshare": 600,
-          "streamingLifestyle": 964
+          "streamingLifestyle": 1164
         },
         "recurringBenefits": [
           {
@@ -2146,6 +2196,16 @@
             "notes": "$15/mo Jan–Nov + $35 in Dec (use-it-or-lose-it)"
           },
           {
+            "id": "plat-oura",
+            "label": "Oura Ring Hardware Credit",
+            "cadence": "annual",
+            "resetBasis": "calendar",
+            "periodAmount": 200,
+            "annualValue": 200,
+            "categoryTag": "shopping",
+            "notes": "Up to $200/yr at Ouraring.com on Oura hardware (enrollment required; excludes subscription)"
+          },
+          {
             "id": "plat-clear",
             "label": "CLEAR+ Membership Credit",
             "cadence": "annual",
@@ -2164,6 +2224,17 @@
             "annualValue": 155,
             "categoryTag": "shopping",
             "notes": "Covers $12.95/mo Walmart+ monthly plan (+ Paramount+)"
+          },
+          {
+            "id": "plat-ge",
+            "label": "Global Entry / TSA PreCheck Credit",
+            "cadence": "multi_year",
+            "resetBasis": "calendar",
+            "periodAmount": 120,
+            "annualValue": 30,
+            "cycleYears": 4,
+            "categoryTag": "security",
+            "notes": "Up to $120 statement credit once every 4 years"
           }
         ],
         "hasPrimaryRentalCdw": false,
@@ -2174,8 +2245,8 @@
       "cardTextTone": "dark",
       "highlights": [
         "Centurion Lounge, Delta Sky Club & Priority Pass access · 0% FTF",
-        "5x direct flights + $600 FHR/THC hotel + $400 Resy + $300 Lululemon credits",
-        "$300 digital entertainment, $200 Uber Cash, $200 airline fee & CLEAR+ credits"
+        "5x direct flights + $600 FHR/THC hotel + $400 Resy + $300 Lululemon + $200 Oura credits",
+        "$300 digital entertainment, $200 Uber Cash, $200 airline fee, Walmart+ & CLEAR+ credits"
       ],
       "networkNotes": [
         "Amex: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
@@ -2191,8 +2262,10 @@
       "standaloneCpp": 1,
       "pooledCpp": 1.75,
       "isTransferEnabler": true,
+      "isChargeCard": true,
       "annualFee": 150,
       "foreignTransactionFeePct": 0,
+      "lastVerified": "Dec 2026",
       "applicationWorkaround": {
         "badge": "Product Change Required",
         "detail": "Closed to direct applications in Aug 2026. Open an Amex Gold or Platinum card first, then request a product change (downgrade) to Classic Green after 1 year."
@@ -2400,6 +2473,7 @@
       "standaloneCpp": 1,
       "pooledCpp": 1.75,
       "isTransferEnabler": true,
+      "isBusinessCard": true,
       "annualFee": 0,
       "foreignTransactionFeePct": 2.7,
       "applicationWorkaround": {
@@ -2877,7 +2951,7 @@
       "baseRate": 3,
       "categoryRates": {
         "travel": {
-          "rate": 3.5
+          "rate": 3
         }
       },
       "perks": {
@@ -3232,6 +3306,362 @@
       ],
       "networkNotes": [
         "Amex network: not accepted at U.S. Costco warehouses."
+      ]
+    },
+    {
+      "id": "citi-custom-cash",
+      "name": "Citi Custom Cash Card",
+      "issuer": "Citi",
+      "network": "Mastercard",
+      "ecosystem": "citi_ty",
+      "rewardUnit": "points",
+      "standaloneCpp": 1,
+      "pooledCpp": 1.7,
+      "annualFee": 0,
+      "foreignTransactionFeePct": 3,
+      "lastVerified": "Dec 2026",
+      "applicationWorkaround": {
+        "badge": "Closed (PC Only)",
+        "detail": "Closed to new direct applications on May 28, 2026. Existing cardholders retain 5% on their top eligible category (up to $500/billing cycle = $6,000/yr); new access requires product-changing another Citi ThankYou card."
+      },
+      "welcomeBonusValue": 0,
+      "welcomeBonusText": "Closed to direct applications May 2026 (product change path only)",
+      "baseRate": 1,
+      "categoryRates": {},
+      "choiceBonusCategories": [
+        "dining",
+        "supermarket",
+        "gas_standalone",
+        "travel",
+        "streaming",
+        "online_shopping"
+      ],
+      "choiceBonusRate": 5,
+      "choiceBonusAnnualCap": 6000,
+      "perks": {
+        "loungeTier": "none",
+        "statementCreditsAnnual": 0,
+        "statementCreditsList": [],
+        "hotelCreditAnnual": 0,
+        "hasPrimaryRentalCdw": false,
+        "hasCellPhoneProtection": false,
+        "noForeignTxFee": false
+      },
+      "cardGradient": "linear-gradient(135deg, #065F46 0%, #0D9488 60%, #115E59 100%)",
+      "cardTextTone": "light",
+      "highlights": [
+        "5% on your top eligible spend category each billing cycle (up to $500/mo = $6k/yr)",
+        "Pools into transferable ThankYou points when paired with Citi Strata Premier / Elite",
+        "Closed to new applications May 28, 2026 (retained for holders & PCs)"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club",
+        "supermarket_fuel"
+      ],
+      "networkNotes": [
+        "Mastercard: not accepted at U.S. Costco warehouses; 5% Grocery excludes Walmart, Target, and wholesale clubs."
+      ]
+    },
+    {
+      "id": "usbank-smartly-visa",
+      "name": "U.S. Bank Smartly Visa Signature",
+      "issuer": "U.S. Bank",
+      "network": "Visa",
+      "ecosystem": "usbank",
+      "rewardUnit": "cashback",
+      "standaloneCpp": 1,
+      "pooledCpp": 1,
+      "annualFee": 0,
+      "foreignTransactionFeePct": 3,
+      "lastVerified": "Dec 2026",
+      "applicationWorkaround": {
+        "badge": "Relationship Tiers (2%–4%)",
+        "detail": "Earns 2% unlimited base cash back ($0 AF). Relationship boosts up to 2.5%–4% (capped at $10,000/billing cycle) require qualifying U.S. Bank Smartly savings balances under tightened 2025–2026 tier rules."
+      },
+      "welcomeBonusValue": 0,
+      "welcomeBonusText": "No upfront cash sign-up bonus (relationship-boosted 2%–4% catch-all)",
+      "baseRate": 2,
+      "categoryRates": {},
+      "perks": {
+        "loungeTier": "none",
+        "statementCreditsAnnual": 0,
+        "statementCreditsList": [],
+        "hotelCreditAnnual": 0,
+        "hasPrimaryRentalCdw": false,
+        "hasCellPhoneProtection": false,
+        "noForeignTxFee": false
+      },
+      "cardGradient": "linear-gradient(135deg, #1E293B 0%, #1E40AF 55%, #0F172A 100%)",
+      "cardTextTone": "light",
+      "highlights": [
+        "2% unlimited base cash back (boostable up to 4% on $10k/cycle with Smartly savings)",
+        "$0 annual fee (3% foreign transaction fee)",
+        "Strict U.S. Bank relationship & recent-inquiry underwriting"
+      ]
+    },
+    {
+      "id": "usbank-altitude-reserve",
+      "name": "U.S. Bank Altitude Reserve",
+      "issuer": "U.S. Bank",
+      "network": "Visa",
+      "ecosystem": "usbank",
+      "rewardUnit": "points",
+      "standaloneCpp": 1,
+      "pooledCpp": 1,
+      "annualFee": 400,
+      "foreignTransactionFeePct": 0,
+      "lastVerified": "Dec 2026",
+      "applicationWorkaround": {
+        "badge": "Discontinued / Legacy",
+        "detail": "Closed to new applications in Nov 2024 and overhauled Dec 2025 (3x mobile wallet/travel now capped at $5,000/billing cycle and $325 annual credit tied to U.S. Bank Travel Center). Retained for existing holders."
+      },
+      "welcomeBonusValue": 0,
+      "welcomeBonusText": "Closed to new applicants (legacy cardholder tracking only)",
+      "baseRate": 1,
+      "categoryRates": {
+        "travel": {
+          "rate": 3,
+          "annualCap": 60000,
+          "fallbackRate": 1
+        }
+      },
+      "perks": {
+        "loungeTier": "basic",
+        "statementCreditsAnnual": 325,
+        "statementCreditsList": [
+          "$325 U.S. Bank Travel Center Credit (overhauled Dec 2025)"
+        ],
+        "hotelCreditAnnual": 0,
+        "creditBreakdown": {
+          "portalHotel": 325
+        },
+        "recurringBenefits": [
+          {
+            "id": "uar-travel",
+            "label": "U.S. Bank Travel Center Credit",
+            "cadence": "annual",
+            "resetBasis": "anniversary",
+            "periodAmount": 325,
+            "annualValue": 325,
+            "categoryTag": "hotel",
+            "notes": "Requires bookings via U.S. Bank Travel Center (eff. Dec 2025)"
+          },
+          {
+            "id": "uar-ge",
+            "label": "Global Entry / TSA PreCheck Credit",
+            "cadence": "multi_year",
+            "resetBasis": "calendar",
+            "periodAmount": 120,
+            "annualValue": 30,
+            "cycleYears": 4,
+            "categoryTag": "security",
+            "notes": "Up to $120 statement credit once every 4 years"
+          }
+        ],
+        "hasPrimaryRentalCdw": true,
+        "hasCellPhoneProtection": false,
+        "noForeignTxFee": true
+      },
+      "cardGradient": "linear-gradient(135deg, #090D16 0%, #1E293B 60%, #475569 100%)",
+      "cardTextTone": "light",
+      "highlights": [
+        "Legacy card (closed Nov 2024): 3x travel & mobile wallet up to $5k/billing cycle",
+        "$325 U.S. Bank Travel Center credit + 8 Priority Pass lounge visits/yr",
+        "Primary rental CDW & 0% foreign transaction fee"
+      ]
+    },
+    {
+      "id": "chase-sapphire-reserve-business",
+      "name": "Chase Sapphire Reserve for Business",
+      "issuer": "Chase",
+      "network": "Visa",
+      "ecosystem": "chase_ur",
+      "rewardUnit": "points",
+      "standaloneCpp": 1.5,
+      "pooledCpp": 1.85,
+      "isTransferEnabler": true,
+      "isBusinessCard": true,
+      "annualFee": 795,
+      "foreignTransactionFeePct": 0,
+      "lastVerified": "Dec 2026",
+      "applicationWorkaround": {
+        "badge": "Business Card (5/24 Gate)",
+        "detail": "Small business card—must be under Chase 5/24 to be approved, though the account does not add to your personal 5/24 count. Includes ZipRecruiter & Google Workspace credits."
+      },
+      "welcomeBonusValue": 1500,
+      "welcomeBonusText": "Elevated Ultimate Rewards business welcome offer after spend",
+      "baseRate": 1,
+      "categoryRates": {
+        "travel": {
+          "rate": 4
+        }
+      },
+      "perks": {
+        "loungeTier": "full",
+        "statementCreditsAnnual": 300,
+        "statementCreditsList": [
+          "$300 Automatic Travel Credit",
+          "$500 The Edit Hotel Credit ($250 semi-annually; $1,000 in 2027)",
+          "$120 Global Entry / TSA PreCheck / NEXUS Credit"
+        ],
+        "hotelCreditAnnual": 500,
+        "creditBreakdown": {
+          "broadTravel": 300,
+          "portalHotel": 500
+        },
+        "recurringBenefits": [
+          {
+            "id": "csrb-travel",
+            "label": "Automatic Travel Credit",
+            "cadence": "annual",
+            "resetBasis": "anniversary",
+            "periodAmount": 300,
+            "annualValue": 300,
+            "categoryTag": "travel",
+            "notes": "Automatically offsets eligible travel purchases each cardmember year"
+          },
+          {
+            "id": "csrb-the-edit",
+            "label": "The Edit Hotel Credit",
+            "cadence": "semiannual",
+            "resetBasis": "calendar",
+            "periodAmount": 250,
+            "annualValue": 500,
+            "categoryTag": "hotel",
+            "notes": "Up to $500/yr ($250/booking, 2-night min; increasing to $1,000 in Jan 2027)"
+          },
+          {
+            "id": "csrb-ge",
+            "label": "Global Entry / TSA PreCheck / NEXUS",
+            "cadence": "multi_year",
+            "resetBasis": "calendar",
+            "periodAmount": 120,
+            "annualValue": 30,
+            "cycleYears": 4,
+            "categoryTag": "security",
+            "notes": "Up to $120 statement credit once every 4 years"
+          }
+        ],
+        "hasPrimaryRentalCdw": true,
+        "hasCellPhoneProtection": true,
+        "noForeignTxFee": true
+      },
+      "cardGradient": "linear-gradient(135deg, #020617 0%, #1E293B 55%, #1E3A8A 100%)",
+      "cardTextTone": "light",
+      "highlights": [
+        "8x Chase Travel, 4x direct flights & hotels, 3x social/search ads · 0% FTF",
+        "$300 auto travel + $500 The Edit hotel + ZipRecruiter & Google Workspace credits",
+        "Chase Sapphire Lounge & Priority Pass access + Primary rental CDW"
+      ]
+    },
+    {
+      "id": "chase-ihg-premier-select",
+      "name": "IHG One Rewards Premier Select",
+      "issuer": "Chase",
+      "network": "Mastercard",
+      "ecosystem": "ihg",
+      "rewardUnit": "points",
+      "standaloneCpp": 0.55,
+      "pooledCpp": 0.55,
+      "annualFee": 350,
+      "foreignTransactionFeePct": 0,
+      "lastVerified": "Dec 2026",
+      "welcomeBonusValue": 900,
+      "welcomeBonusText": "Elevated IHG One Rewards bonus points after spend",
+      "baseRate": 3,
+      "categoryRates": {
+        "travel": {
+          "rate": 5
+        },
+        "dining": {
+          "rate": 5
+        },
+        "supermarket": {
+          "rate": 5
+        },
+        "gas_standalone": {
+          "rate": 5
+        },
+        "supermarket_fuel": {
+          "rate": 5
+        }
+      },
+      "perks": {
+        "loungeTier": "none",
+        "statementCreditsAnnual": 500,
+        "statementCreditsList": [
+          "Annual Anniversary Free Night Award (up to 60,000 pts)",
+          "$300 Annual IHG Food & Beverage Credits ($75/qtr)",
+          "$200 Annual Airline Statement Credit",
+          "Global Entry / TSA PreCheck credit ($120 every 4 yrs)"
+        ],
+        "hotelCreditAnnual": 200,
+        "creditBreakdown": {
+          "broadTravel": 200,
+          "portalHotel": 200,
+          "diningRideshare": 300
+        },
+        "recurringBenefits": [
+          {
+            "id": "ihgps-fna",
+            "label": "60,000-pt Anniversary Free Night",
+            "cadence": "annual",
+            "resetBasis": "anniversary",
+            "periodAmount": 200,
+            "annualValue": 200,
+            "categoryTag": "hotel",
+            "notes": "Issued each anniversary year (up to 60,000 pts) at eligible IHG properties"
+          },
+          {
+            "id": "ihgps-fb",
+            "label": "IHG Food & Beverage Credit",
+            "cadence": "quarterly",
+            "resetBasis": "calendar",
+            "periodAmount": 75,
+            "annualValue": 300,
+            "categoryTag": "dining",
+            "notes": "Up to $75/quarter applied to room F&B charges at IHG hotels"
+          },
+          {
+            "id": "ihgps-airline",
+            "label": "Annual Airline Statement Credit",
+            "cadence": "annual",
+            "resetBasis": "calendar",
+            "periodAmount": 200,
+            "annualValue": 200,
+            "categoryTag": "airline",
+            "notes": "Up to $200/calendar year in eligible airline statement credits"
+          },
+          {
+            "id": "ihgps-ge",
+            "label": "Global Entry / TSA PreCheck / NEXUS",
+            "cadence": "multi_year",
+            "resetBasis": "calendar",
+            "periodAmount": 120,
+            "annualValue": 30,
+            "cycleYears": 4,
+            "categoryTag": "security",
+            "notes": "Up to $120 credit once every 4 years"
+          }
+        ],
+        "hasPrimaryRentalCdw": false,
+        "hasCellPhoneProtection": false,
+        "noForeignTxFee": true
+      },
+      "cardGradient": "linear-gradient(135deg, #064E3B 0%, #0D9488 55%, #0F172A 100%)",
+      "cardTextTone": "light",
+      "highlights": [
+        "IHG Platinum Elite status + 20 Elite Night Credits + Fourth Night Free on award stays",
+        "60k-pt Anniversary Free Night + $200/yr airline credit + $300/yr IHG F&B rewards ($75/qtr)",
+        "$350 annual fee · 0% foreign transaction fees"
+      ],
+      "excludedChannels": [
+        "superstore",
+        "wholesale_club"
+      ],
+      "networkNotes": [
+        "Mastercard: not accepted at U.S. Costco warehouses in-store."
       ]
     }
   ],

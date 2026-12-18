@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastVerified": "Nov 2026",
+  "lastVerified": "Dec 2026",
   "issuers": [
     {
       "id": "chase",
@@ -32,11 +32,9 @@
         {
           "id": "chase_sapphire",
           "name": "Sapphire Family",
-          "cardIds": ["chase-sapphire-preferred", "chase-sapphire-reserve"],
-          "maxSimultaneousHeld": 1,
-          "bonusCooldownMonths": 48,
+          "cardIds": ["chase-sapphire-preferred", "chase-sapphire-reserve", "chase-sapphire-reserve-business"],
           "oncePerLifetime": false,
-          "summary": "You can hold only one Sapphire card at a time and must wait 48 months since your last Sapphire sign-up bonus to qualify for another."
+          "summary": "Chase replaced the 48-month & One-Sapphire rules with per-product once-per-lifetime bonus eligibility (with pre-submit pop-up warnings). You can hold Preferred, Reserve & Reserve for Business simultaneously if under 5/24."
         },
         {
           "id": "chase_ink_cash_unlimited",
@@ -49,7 +47,7 @@
           ],
           "bonusCooldownMonths": 24,
           "oncePerLifetime": false,
-          "summary": "Wait at least 30–90 days between Ink business applications; Chase Ink accounts do not add to your personal 5/24 count, though you must be under 5/24 to be approved."
+          "summary": "Wait at least 30–90 days between Ink business applications and expect tighter repeat-Ink & sole-prop scrutiny; Chase Ink accounts do not add to your personal 5/24 count, though you must be under 5/24 to be approved."
         }
       ]
     },
@@ -83,7 +81,7 @@
           "cardIds": ["amex-green", "amex-gold", "amex-platinum"],
           "ladderOrder": ["amex-green", "amex-gold", "amex-platinum"],
           "oncePerLifetime": true,
-          "summary": "Amex once-per-lifetime & family language: holding Platinum typically disqualifies Gold and Green bonuses, and holding Gold typically disqualifies Green bonuses."
+          "summary": "Amex once-per-lifetime & family language: holding Platinum typically disqualifies Gold and Classic Green bonuses, and holding Gold typically disqualifies Classic Green bonuses (Classic Green closed to direct apps Aug 2026)."
         },
         {
           "id": "amex_blue_cash_ladder",
@@ -122,17 +120,17 @@
         {
           "id": "citi_thankyou_strata",
           "name": "Citi ThankYou / Strata Family",
-          "cardIds": ["citi-strata-elite", "citi-strata-premier", "citi-strata"],
+          "cardIds": ["citi-strata-elite", "citi-strata-premier", "citi-strata", "citi-custom-cash"],
           "bonusCooldownMonths": 48,
           "oncePerLifetime": false,
-          "summary": "48-month welcome bonus cooldown applies on Strata Premier / Strata Elite; product changes within ThankYou cards reset or preserve clock rules carefully."
+          "summary": "48-month welcome bonus cooldown applies on Strata Premier / Strata Elite; peer-to-peer ThankYou point sharing ended May 17, 2026 (pool across your own cards only), and Custom Cash closed to new direct apps May 28, 2026 (PC only)."
         },
         {
           "id": "citi_costco_cobrand",
           "name": "Costco Anywhere Visa Rules",
           "cardIds": ["citi-costco-anywhere"],
           "oncePerLifetime": false,
-          "summary": "Requires active paid Costco membership; rewards redeem annually as a Costco certificate and the card cannot be downgraded to Double Cash or Custom Cash."
+          "summary": "Requires active paid Costco membership ($65 Gold Star / $130 Executive); earns 5% at Costco Gas & 4% other gas/EV up to $7k/yr, redeems annually as a February Costco certificate, and cannot be product-changed."
         }
       ]
     },
@@ -158,7 +156,7 @@
       "productFamilies": [
         {
           "id": "bofa_preferred_rewards",
-          "name": "BofA Preferred Rewards Ecosystem",
+          "name": "BofA Rewards Ecosystem (formerly Preferred Rewards)",
           "cardIds": [
             "bofa-customized-cash",
             "bofa-unlimited-cash",
@@ -167,7 +165,7 @@
             "bofa-premium-rewards-elite"
           ],
           "oncePerLifetime": false,
-          "summary": "Holding $20k/$50k/$100k+ at BofA or Merrill boosts earn rates by 25%/50%/75%. Subject to 24-month bonus cooldown on identical Premium Rewards tiers."
+          "summary": "Effective May 27, 2026, personal BofA Rewards tiers boost earn rates by +10% (Member $0+), +25% (Preferred Plus $30k+), +50% (Preferred Honors $100k+), and +75% (Premier $1M+) across BofA/Merrill balances (Business tiers remain $20k/$50k/$100k+). Subject to 24-month bonus cooldown on identical Premium Rewards tiers."
         }
       ]
     },
@@ -199,7 +197,7 @@
           ],
           "bonusCooldownMonths": 48,
           "oncePerLifetime": false,
-          "summary": "Capital One pulls all 3 credit bureaus and tends to decline high-velocity applicants with many recent accounts; 48-month welcome bonus cooldown applies to Venture tiers."
+          "summary": "Capital One pulls all 3 credit bureaus and tends to decline high-velocity applicants with many recent accounts; 48-month welcome bonus cooldown applies to Venture tiers. Following the Capital One–Discover merger, Discover accounts are gradually migrating into Capital One's portal."
         }
       ]
     },
@@ -252,11 +250,11 @@
       "productFamilies": [
         {
           "id": "usbank_core",
-          "name": "U.S. Bank Altitude & Cash+",
-          "cardIds": ["usbank-altitude-connect", "usbank-cash-plus"],
+          "name": "U.S. Bank Altitude, Smartly & Cash+",
+          "cardIds": ["usbank-altitude-connect", "usbank-cash-plus", "usbank-smartly-visa", "usbank-altitude-reserve"],
           "bonusCooldownMonths": 60,
           "oncePerLifetime": false,
-          "summary": "Strict recent-inquiry underwriting; having a U.S. Bank checking or savings relationship noticeably improves approval odds."
+          "summary": "Strict recent-inquiry underwriting; a U.S. Bank deposit relationship improves approval odds and unlocks Smartly tiers (2%–4% up to $10k/cycle under tightened 2025–2026 rules). Altitude Reserve remains closed to new applicants (Nov 2024)."
         }
       ]
     },
@@ -283,7 +281,7 @@
           "cardIds": ["discover-it-cash-back"],
           "bonusCooldownMonths": 12,
           "oncePerLifetime": false,
-          "summary": "Year-1 Cashback Match applies only to new Discover it accounts in their first 12 billing cycles; 5% rotating quarters must be activated quarterly."
+          "summary": "Year-1 Cashback Match applies only to new Discover it accounts in their first 12 billing cycles; 5% rotating quarters must be activated quarterly. Existing Discover card terms remain unchanged as accounts migrate under Capital One."
         }
       ]
     },
@@ -308,7 +306,7 @@
           "cardIds": ["bilt-blue", "bilt-obsidian", "bilt-palladium"],
           "maxSimultaneousHeld": 1,
           "oncePerLifetime": false,
-          "summary": "Only one active Bilt 2.0 card tier can typically be held per primary member; fee-free US rent ACH rewards apply only to U.S. residential leases."
+          "summary": "Only one active Bilt 2.0 card tier can typically be held per primary member; fee-free US rent and residential mortgage ACH rewards scale 0.5x–1.25x based on everyday spend ratio."
         }
       ]
     },

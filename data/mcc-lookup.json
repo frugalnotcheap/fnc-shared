@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastVerified": "Nov 2026",
+  "lastVerified": "Dec 2026",
   "entries": [
     {
       "id": "costco-warehouse",
@@ -220,6 +220,127 @@
       "requiredNetworks": ["Mastercard"],
       "overrideWarning": "Most landlords charge a 2.5%–3% card processing surcharge unless paid through Bilt fee-free ACH on a U.S. lease (0.5x–1.25x tiered Bilt 2.0 points).",
       "recommendedCardIds": ["bilt-blue", "bilt-obsidian", "bilt-palladium"]
+    },
+    {
+      "id": "fast-food-qsr",
+      "merchant": "Fast Food & Quick-Service Restaurants (McDonald's, Chick-fil-A, Taco Bell, Chipotle)",
+      "aliases": ["mcdonalds", "mcdonald's", "chick-fil-a", "taco bell", "wendys", "burger king", "panda express", "fast food", "5814"],
+      "mcc": "5814",
+      "mccDescription": "Fast Food Restaurants",
+      "spendChannel": "dining",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "MCC 5814 qualifies for Dining multipliers across major issuers (Amex Gold 4x, CSP/CSR 3x, Citi Strata Elite 3x/6x, Savor 3%, Custom Cash 5%). Food courts inside hospitals, universities, or superstores may code as MCC 5499 or 5310 instead.",
+      "recommendedCardIds": ["amex-gold", "citi-custom-cash", "citi-strata-elite", "chase-sapphire-preferred", "capital-one-savor"]
+    },
+    {
+      "id": "bakeries-specialty-food",
+      "merchant": "Bakeries, Patisseries & Specialty Food Shops",
+      "aliases": ["bakery", "patisserie", "bread", "donuts", "5462"],
+      "mcc": "5462",
+      "mccDescription": "Bakeries",
+      "spendChannel": "other",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Standalone bakeries coding as MCC 5462 frequently miss both U.S. Supermarket (MCC 5411) and Restaurant (MCC 5812/5814) bonuses—especially on Amex Gold/BCP. Use a 2%–3% catch-all card unless confirmed as 5812/5814.",
+      "recommendedCardIds": ["robinhood-gold-card", "sofi-unlimited-2", "capital-one-venture-x", "citi-double-cash", "wells-fargo-active-cash"]
+    },
+    {
+      "id": "convenience-stores-snacks",
+      "merchant": "Convenience Stores & Gas Mini-Marts (7-Eleven, Circle K, Wawa In-Store)",
+      "aliases": ["7-eleven", "7 eleven", "circle k", "mini mart", "convenience store", "5499"],
+      "mcc": "5499",
+      "mccDescription": "Miscellaneous Food Stores — Convenience Stores & Specialty Markets",
+      "spendChannel": "other",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Inside convenience stores usually code as MCC 5499 rather than Gas (5541/5542) or Supermarkets (5411), earning only 1x on most grocery and fuel cards. Pay at the pump for fuel rates or use a 2%+ flat card inside.",
+      "recommendedCardIds": ["robinhood-gold-card", "sofi-unlimited-2", "capital-one-venture-x", "citi-double-cash", "wells-fargo-active-cash"]
+    },
+    {
+      "id": "drugstores-pharmacies",
+      "merchant": "Drugstores & Pharmacies (CVS, Walgreens, Rite Aid)",
+      "aliases": ["cvs", "walgreens", "rite aid", "pharmacy", "drugstore", "5912"],
+      "mcc": "5912",
+      "mccDescription": "Drug Stores and Pharmacies",
+      "spendChannel": "online_shopping",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Standalone pharmacies (MCC 5912) trigger 3x on Chase Freedom Unlimited / Freedom Flex and 3% on AAA Daily Advantage. Pharmacies inside Target, Walmart, or Costco inherit their parent store MCC (5310/5300) instead.",
+      "recommendedCardIds": ["chase-freedom-unlimited", "chase-freedom-flex", "aaa-daily-advantage", "robinhood-gold-card", "capital-one-venture-x"]
+    },
+    {
+      "id": "home-improvement-hardware",
+      "merchant": "Home Improvement & Hardware Stores (The Home Depot, Lowe's, Ace Hardware)",
+      "aliases": ["home depot", "the home depot", "lowes", "lowe's", "ace hardware", "hardware", "5200", "5211"],
+      "mcc": "5200",
+      "mccDescription": "Home Supply Warehouse Stores (5200 / 5211)",
+      "spendChannel": "other",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Home improvement warehouses code as MCC 5200/5211 (unbonused on general dining/grocery cards). Eligible for Citi Custom Cash 5% Home Improvement, BofA Customized Cash Home Improvement/Furnishings, or 2%–3% flat cards.",
+      "recommendedCardIds": ["citi-custom-cash", "robinhood-gold-card", "sofi-unlimited-2", "capital-one-venture-x", "wells-fargo-active-cash"]
+    },
+    {
+      "id": "utilities-bills",
+      "merchant": "Electric, Gas, Water & Municipal Utilities",
+      "aliases": ["utilities", "electric", "water bill", "power bill", "pge", "coned", "4900"],
+      "mcc": "4900",
+      "mccDescription": "Utilities — Electric, Gas, Sanitary & Water",
+      "spendChannel": "other",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Utilities (MCC 4900) earn 5% with U.S. Bank Cash+ (Home Utilities category, up to $2k/qtr combined) and occasionally appear on Discover it 5% quarters; otherwise use a 2%+ flat card if no surcharge exceeds rewards.",
+      "recommendedCardIds": ["usbank-cash-plus", "robinhood-gold-card", "sofi-unlimited-2", "capital-one-venture-x", "citi-double-cash"]
+    },
+    {
+      "id": "wireless-telecom-cable",
+      "merchant": "Wireless Phone, Internet & Cable Services (Verizon, AT&T, T-Mobile, Xfinity)",
+      "aliases": ["verizon", "at&t", "att", "t-mobile", "tmobile", "mint mobile", "xfinity", "spectrum", "wireless", "4814"],
+      "mcc": "4814",
+      "mccDescription": "Telecommunication Services & Equipment",
+      "spendChannel": "streaming",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "MCC 4814 triggers 5% on Chase Ink Cash & U.S. Bank Cash+ (Cell Phone / Internet) and 3x on Ink Preferred & Wells Fargo Autograph (includes cell phone protection). Amex BCP 6% streaming covers digital subscriptions only, not wireless bills.",
+      "recommendedCardIds": ["chase-ink-business-cash", "usbank-cash-plus", "wells-fargo-autograph", "chase-ink-business-preferred"]
+    },
+    {
+      "id": "transit-rideshare-local",
+      "merchant": "Transit, Rideshare, Commuter Rail & Tolls (Uber, Lyft, MTA, Amtrak, E-ZPass)",
+      "aliases": ["subway", "mta", "bart", "metro", "amtrak", "train", "tolls", "ezpass", "parking", "4111", "4121", "4784"],
+      "mcc": "4111",
+      "mccDescription": "Local & Suburban Commuter Passenger Transportation (4111 / 4121)",
+      "spendChannel": "travel",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Commuter transit, rideshare, parking, and tolls (MCC 4111/4121/4784/7523) earn 3x–4x on broad Travel/Transit cards (Amex BCP 3%, Classic Green 3x, CSR 4x flights/hotels vs CSP 2x, U.S. Bank Altitude Connect 4x, Wells Fargo Autograph 3x).",
+      "recommendedCardIds": ["usbank-altitude-connect", "wells-fargo-autograph", "amex-blue-cash-preferred", "amex-green", "chase-sapphire-preferred"]
+    },
+    {
+      "id": "department-stores",
+      "merchant": "Department Stores (Nordstrom, Macy's, Kohl's, Bloomingdale's)",
+      "aliases": ["nordstrom", "macys", "macy's", "kohls", "kohl's", "bloomingdales", "department store", "5311"],
+      "mcc": "5311",
+      "mccDescription": "Department Stores",
+      "spendChannel": "online_shopping",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "MCC 5311 qualifies for U.S. Bank Cash+ 5% Department Stores (up to $2k/qtr combined) and online purchases qualify for BofA Customized Cash 3% Online Shopping & Amex BCE 3% Online Retail.",
+      "recommendedCardIds": ["usbank-cash-plus", "bofa-customized-cash", "amex-blue-cash-everyday", "robinhood-gold-card"]
+    },
+    {
+      "id": "electronics-stores",
+      "merchant": "Electronics & Computer Stores (Best Buy, Apple Store, Micro Center, B&H Photo)",
+      "aliases": ["best buy", "apple store", "micro center", "b&h", "electronics", "5732"],
+      "mcc": "5732",
+      "mccDescription": "Electronics Stores",
+      "spendChannel": "online_shopping",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "MCC 5732 earns 5% on U.S. Bank Cash+ (Electronics Stores) and online orders generally earn 3% on BofA Customized Cash & Amex BCE. Citi Strata Elite includes an annual $200 Splurge Credit usable at Best Buy.",
+      "recommendedCardIds": ["usbank-cash-plus", "bofa-customized-cash", "amex-blue-cash-everyday", "citi-strata-elite", "robinhood-gold-card"]
+    },
+    {
+      "id": "insurance-medical-taxes",
+      "merchant": "Insurance, Healthcare & Tax Payments (GEICO, Medical/Dental, IRS)",
+      "aliases": ["insurance", "geico", "progressive", "state farm", "medical", "hospital", "dentist", "irs", "taxes", "6300", "8011", "9311"],
+      "mcc": "6300",
+      "mccDescription": "Insurance (6300), Medical (8011/8021) & Tax Payments (9311)",
+      "spendChannel": "other",
+      "requiredNetworks": ["Visa", "Mastercard", "Amex", "Discover"],
+      "overrideWarning": "Non-category bills earn base rates—use a 2%–3% flat catch-all card or sign-up bonus spend. Federal IRS processors charge ~1.75%–1.85% fees, so paying taxes by card only nets positive on 2%+ cards or welcome bonuses.",
+      "recommendedCardIds": ["robinhood-gold-card", "sofi-unlimited-2", "capital-one-venture-x", "citi-double-cash", "wells-fargo-active-cash"]
     }
   ]
 }
