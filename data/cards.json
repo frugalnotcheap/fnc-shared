@@ -76,7 +76,8 @@
         "3x dining, gas & EV charging, vacation rentals, online groceries & select streaming",
         "5x Chase Travel, 2x general travel · 0% FTF (new Hyatt transfers 4:3 eff. Oct 2026)",
         "$100/yr Chase Travel hotel credit, $120 Global Entry credit & Primary rental CDW"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "chase-sapphire-reserve",
@@ -202,7 +203,8 @@
         "4x direct flights & hotels (8x Chase Travel) + 3x dining worldwide",
         "$300 auto travel + $500 The Edit hotel + OpenTable, StubHub & Lyft credits",
         "Chase Sapphire Lounge & Priority Pass access · 0% FTF"
-      ]
+      ],
+      "creditTier": "Excellent"
     },
     {
       "id": "chase-freedom-unlimited",
@@ -241,7 +243,8 @@
         "1.5x catch-all on all unbonused spending",
         "Pools 1:1 into Sapphire points when paired",
         "$0 annual fee (3% foreign transaction fee)"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "chase-freedom-flex",
@@ -299,7 +302,8 @@
       ],
       "networkNotes": [
         "Mastercard: not accepted at U.S. Costco warehouses in-store; rotating grocery/gas quarters generally exclude Walmart/Target & warehouse clubs."
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "chase-freedom-rise",
@@ -331,7 +335,8 @@
         "Flat 1.5% cash back starter card for building Chase history",
         "Pools Ultimate Rewards with Sapphire Preferred/Reserve",
         "$0 annual fee"
-      ]
+      ],
+      "creditTier": "Fair / Starter"
     },
     {
       "id": "chase-ink-business-preferred",
@@ -377,7 +382,8 @@
         "3x on travel, shipping, internet, cable & phone services",
         "Enables Ultimate Rewards airline/hotel transfers (Hyatt 4:3 eff. Oct 2026; others 1:1)",
         "Cell phone protection + primary rental CDW + 0% FTF"
-      ]
+      ],
+      "creditTier": "Excellent"
     },
     {
       "id": "chase-ink-business-cash",
@@ -450,7 +456,8 @@
       ],
       "excludedChannels": [
         "supermarket_fuel"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "chase-ink-business-unlimited",
@@ -483,7 +490,8 @@
         "Unlimited 1.5x catch-all with huge 75k welcome bonus",
         "Pools with Sapphire Preferred/Reserve for travel transfers",
         "$0 annual fee"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "chase-world-of-hyatt",
@@ -537,7 +545,8 @@
         "Annual Category 1–4 Hyatt Free Night Award every anniversary",
         "4x at Hyatt properties + 2x dining, airlines & transit",
         "0% foreign transaction fees"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "chase-bonvoy-bold",
@@ -583,7 +592,8 @@
       "excludedChannels": [
         "superstore",
         "wholesale_club"
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "chase-bonvoy-boundless",
@@ -674,7 +684,8 @@
       "excludedChannels": [
         "superstore",
         "wholesale_club"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "chase-ihg-premier",
@@ -771,7 +782,8 @@
       ],
       "networkNotes": [
         "Mastercard: not accepted at U.S. Costco warehouses in-store."
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "chase-ink-business-premier",
@@ -809,7 +821,8 @@
         "Unlimited 2% cash back everywhere + 2.5% on single purchases of $5,000+",
         "$1,000 welcome bonus · Primary rental CDW & cell phone protection",
         "$195 annual fee · 0% foreign transaction fee (cash back only, non-transferable)"
-      ]
+      ],
+      "creditTier": "Excellent"
     },
     {
       "id": "bofa-customized-cash",
@@ -893,7 +906,8 @@
       ],
       "networkNotes": [
         "Visa: accepted at Costco warehouses (2% wholesale club); Walmart/Target in-store earn 1% base."
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "bofa-unlimited-cash",
@@ -926,7 +940,8 @@
         "Unlimited 1.5% cash back on all purchases",
         "Scales from 1.65% (Member) to 2.25% (Preferred Honors $100k+) & 2.62% (Premier $1M+)",
         "$0 annual fee"
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "bofa-travel-rewards",
@@ -958,7 +973,8 @@
         "Unlimited 1.5x points on all purchases for travel/dining credits",
         "$0 annual fee & 0% foreign transaction fees",
         "No travel portal restrictions"
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "bofa-premium-rewards",
@@ -1025,7 +1041,8 @@
         "2x travel & dining, 1.5x everything else (0% FTF)",
         "$100 annual airline incidental fee credit covers the $95 fee",
         "TSA PreCheck / Global Entry credit"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "bofa-premium-rewards-elite",
@@ -1104,7 +1121,8 @@
         "$300 airline incidental + $150 lifestyle credits annually",
         "20% airfare discount via BofA Travel Center (~1.25¢/pt airfare value)",
         "Up to 4 Priority Pass memberships + Primary rental CDW"
-      ]
+      ],
+      "creditTier": "Excellent"
     },
     {
       "id": "citi-strata-premier",
@@ -1173,7 +1191,8 @@
       ],
       "networkNotes": [
         "Mastercard: not accepted at U.S. Costco warehouses; 3x grocery & gas exclude superstores, wholesale clubs, and supermarket gas pumps."
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "citi-double-cash",
@@ -1208,7 +1227,8 @@
       ],
       "networkNotes": [
         "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "citi-strata-elite",
@@ -1304,7 +1324,8 @@
       ],
       "networkNotes": [
         "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
-      ]
+      ],
+      "creditTier": "Excellent"
     },
     {
       "id": "citi-strata",
@@ -1360,7 +1381,8 @@
       ],
       "networkNotes": [
         "Mastercard: not accepted at U.S. Costco warehouses; 3x excludes superstores, wholesale clubs, and supermarket fuel."
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "capital-one-venture-x",
@@ -1437,7 +1459,8 @@
         "2x miles on every single purchase · 0% foreign transaction fee",
         "$300 travel portal credit + 10k anniversary miles offset the $395 fee",
         "Capital One Lounges, Priority Pass (no free guests under $75k spend eff. Feb 2026) & Primary CDW"
-      ]
+      ],
+      "creditTier": "Excellent"
     },
     {
       "id": "capital-one-venture",
@@ -1490,7 +1513,8 @@
       ],
       "networkNotes": [
         "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "capital-one-venture-one",
@@ -1526,7 +1550,8 @@
       ],
       "networkNotes": [
         "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "capital-one-savor",
@@ -1575,7 +1600,8 @@
       ],
       "networkNotes": [
         "Mastercard: not accepted at U.S. Costco warehouses; 3% grocery explicitly excludes Walmart & Target superstores."
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "capital-one-quicksilver",
@@ -1610,7 +1636,8 @@
       ],
       "networkNotes": [
         "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "wells-fargo-autograph",
@@ -1659,7 +1686,8 @@
       ],
       "excludedChannels": [
         "supermarket_fuel"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "wells-fargo-autograph-journey",
@@ -1716,7 +1744,8 @@
         "5x hotels, 4x airlines, 3x other travel & dining (no portal required)",
         "$50 annual airline credit + cell phone protection",
         "0% foreign transaction fee & airline transfer partners"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "wells-fargo-active-cash",
@@ -1748,7 +1777,8 @@
         "Unlimited 2% cash rewards on all purchases",
         "Converts to transferable points when paired with Autograph",
         "Cell phone protection up to $600 ($0 annual fee)"
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "wells-fargo-one-key",
@@ -1798,7 +1828,8 @@
       ],
       "networkNotes": [
         "Mastercard: not accepted at U.S. Costco warehouses."
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "bilt-blue",
@@ -1840,7 +1871,8 @@
       ],
       "networkNotes": [
         "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "bilt-obsidian",
@@ -1912,7 +1944,8 @@
       ],
       "networkNotes": [
         "Mastercard: not accepted at U.S. Costco warehouses; grocery choice excludes Walmart/Target."
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "bilt-palladium",
@@ -1983,7 +2016,8 @@
       ],
       "networkNotes": [
         "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
-      ]
+      ],
+      "creditTier": "Excellent"
     },
     {
       "id": "amex-gold",
@@ -2088,7 +2122,8 @@
       ],
       "networkNotes": [
         "Amex: not accepted at Costco warehouses; 4x U.S. Supermarkets excludes Walmart, Target, and wholesale clubs."
-      ]
+      ],
+      "creditTier": "Excellent"
     },
     {
       "id": "amex-platinum",
@@ -2250,7 +2285,8 @@
       ],
       "networkNotes": [
         "Amex: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
-      ]
+      ],
+      "creditTier": "Excellent"
     },
     {
       "id": "amex-green",
@@ -2316,7 +2352,8 @@
       ],
       "networkNotes": [
         "Amex: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "amex-blue-cash-preferred",
@@ -2388,7 +2425,8 @@
       ],
       "networkNotes": [
         "Amex: excludes superstores, wholesale clubs, and supermarket/warehouse fuel stations."
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "amex-blue-cash-everyday",
@@ -2461,7 +2499,8 @@
       ],
       "networkNotes": [
         "Amex: excludes superstores, wholesale clubs, and supermarket/warehouse fuel stations."
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "amex-blue-business-plus",
@@ -2502,7 +2541,8 @@
       ],
       "networkNotes": [
         "Amex: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "aaa-daily-advantage",
@@ -2589,7 +2629,8 @@
       ],
       "networkNotes": [
         "Visa: accepted at Costco warehouses (3% wholesale club); Walmart Supercenter/Target earn 1% base safely modeled."
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "aaa-travel-advantage",
@@ -2666,7 +2707,8 @@
       "excludedChannels": [
         "superstore",
         "wholesale_club"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "usbank-altitude-connect",
@@ -2738,7 +2780,8 @@
         "superstore",
         "wholesale_club",
         "supermarket_fuel"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "usbank-cash-plus",
@@ -2813,7 +2856,8 @@
         "superstore",
         "wholesale_club",
         "supermarket_fuel"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "discover-it-cash-back",
@@ -2883,7 +2927,8 @@
       ],
       "networkNotes": [
         "Discover network: not accepted at U.S. Costco warehouses (5% wholesale club quarter applies to Sam's Club, BJ's & Costco.com)."
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "paypal-cashback-mastercard",
@@ -2926,7 +2971,8 @@
       ],
       "networkNotes": [
         "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "robinhood-gold-card",
@@ -2969,7 +3015,8 @@
         "Unlimited 3% cash back across every category into Robinhood brokerage",
         "5% on travel booked via Robinhood Travel · 3% foreign tx fee (new cards)",
         "Member-only: requires active Robinhood Gold subscription ($50/yr)"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "sofi-unlimited-2",
@@ -3007,7 +3054,8 @@
       ],
       "networkNotes": [
         "Mastercard: accepted at Sam's Club & BJ's, but not accepted inside U.S. Costco warehouses (Visa only)."
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "sofi-everyday-cash",
@@ -3060,7 +3108,8 @@
       ],
       "networkNotes": [
         "Mastercard: not accepted at U.S. Costco warehouses."
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "citi-costco-anywhere",
@@ -3118,7 +3167,8 @@
       ],
       "networkNotes": [
         "Visa: 2% on Costco & Costco.com (4%–5% eligible gas/EV up to $7,000/yr; excludes supermarket gas & superstores)."
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "chase-prime-visa",
@@ -3169,7 +3219,8 @@
       ],
       "excludedChannels": [
         "supermarket_fuel"
-      ]
+      ],
+      "creditTier": "Good"
     },
     {
       "id": "fidelity-rewards-visa",
@@ -3217,7 +3268,8 @@
         "Unlimited 2% cash back deposited into Fidelity accounts",
         "$0 annual fee & 0% foreign transaction fee",
         "TSA PreCheck / Global Entry credit ($100)"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "alliant-cashback-visa",
@@ -3252,7 +3304,8 @@
         "Flat 1.5% cash back uncapped (2.5% Tier One program discontinued late 2025)",
         "$0 annual fee & 0% foreign transaction fees",
         "Member-only credit union card"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "navy-federal-more-rewards",
@@ -3306,7 +3359,8 @@
       ],
       "networkNotes": [
         "Amex network: not accepted at U.S. Costco warehouses."
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "citi-custom-cash",
@@ -3361,7 +3415,8 @@
       ],
       "networkNotes": [
         "Mastercard: not accepted at U.S. Costco warehouses; 5% Grocery excludes Walmart, Target, and wholesale clubs."
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "usbank-smartly-visa",
@@ -3398,7 +3453,8 @@
         "2% unlimited base cash back (boostable up to 4% on $10k/cycle with Smartly savings)",
         "$0 annual fee (3% foreign transaction fee)",
         "Strict U.S. Bank relationship & recent-inquiry underwriting"
-      ]
+      ],
+      "creditTier": "Good–Excellent"
     },
     {
       "id": "usbank-altitude-reserve",
@@ -3469,7 +3525,8 @@
         "Legacy card (closed Nov 2024): 3x travel & mobile wallet up to $5k/billing cycle",
         "$325 U.S. Bank Travel Center credit + 8 Priority Pass lounge visits/yr",
         "Primary rental CDW & 0% foreign transaction fee"
-      ]
+      ],
+      "creditTier": "Excellent"
     },
     {
       "id": "chase-sapphire-reserve-business",
@@ -3553,7 +3610,8 @@
         "8x Chase Travel, 4x direct flights & hotels, 3x social/search ads · 0% FTF",
         "$300 auto travel + $500 The Edit hotel + ZipRecruiter & Google Workspace credits",
         "Chase Sapphire Lounge & Priority Pass access + Primary rental CDW"
-      ]
+      ],
+      "creditTier": "Excellent"
     },
     {
       "id": "chase-ihg-premier-select",
@@ -3662,7 +3720,8 @@
       ],
       "networkNotes": [
         "Mastercard: not accepted at U.S. Costco warehouses in-store."
-      ]
+      ],
+      "creditTier": "Excellent"
     }
   ],
   "spendCategories": [
