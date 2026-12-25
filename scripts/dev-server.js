@@ -13,6 +13,7 @@ const MIME_TYPES = {
   '.json': 'application/json; charset=utf-8',
   '.ts': 'text/plain; charset=utf-8',
   '.md': 'text/markdown; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
   '.html': 'text/html; charset=utf-8',
 };
 
@@ -41,6 +42,11 @@ const INDEX_HTML = `<!doctype html>
       <li><a href="/src/handoff.js"><code>/src/handoff.js</code></a> (<a href="/src/handoff.d.ts">.d.ts</a>)</li>
       <li><a href="/src/bugReporter.js"><code>/src/bugReporter.js</code></a> (<a href="/src/bugReporter.d.ts">.d.ts</a>)</li>
       <li><a href="/src/dataLoader.js"><code>/src/dataLoader.js</code></a> (<a href="/src/dataLoader.d.ts">.d.ts</a>)</li>
+      <li><a href="/src/theme.js"><code>/src/theme.js</code></a> (<a href="/src/theme.d.ts">.d.ts</a>)</li>
+      <li><a href="/src/styles.css"><code>/src/styles.css</code></a></li>
+      <li><a href="/src/formatters.js"><code>/src/formatters.js</code></a> (<a href="/src/formatters.d.ts">.d.ts</a>)</li>
+      <li><a href="/src/charts.js"><code>/src/charts.js</code></a> (<a href="/src/charts.d.ts">.d.ts</a>)</li>
+      <li><a href="/src/react.js"><code>/src/react.js</code></a> (<a href="/src/react.d.ts">.d.ts</a>)</li>
     </ul>
     <h2>Data &amp; Docs</h2>
     <ul>

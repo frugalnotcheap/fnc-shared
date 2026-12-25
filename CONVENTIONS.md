@@ -67,6 +67,46 @@ Stale-While-Revalidate dataset loader with instant cache-busting.
   3. Verifies `remoteData.schemaVersion === expectedSchemaVersion` before saving to `localStorage` and calling `onUpdate(remoteData)`.
 - **Constants**: `CDN_BASE_URL`.
 
+### 5. `src/theme.js` (`src/theme.d.ts`) — `./theme`
+
+Shared `fnc_theme_v1` design tokens, ECharts theme builder/registration (`registerFncEChartsThemes`, `getEChartsTheme`, `getEChartsThemeName`), and SSR-safe theme manager (`THEME_STORAGE_KEY = 'fnc_theme_v1'`, `resolveInitialDarkMode`, `isDarkMode`, `setTheme`, `toggleTheme`, `onThemeChange`). Zero external imports.
+
+### 6. `src/styles.css` — `./styles.css`
+
+Cascade-safe CSS custom properties and utilities (`.fnc-print-hidden`, `.fnc-tabular-nums`, `:focus-visible` `#059669` ring, `prefers-reduced-motion` guard, print light-mode fallback, `.yield-slider` track/thumb tokens). Wraps rules in `@layer fnc` with no unlayered element resets for Tailwind v4 safety.
+
+### 7. `src/formatters.js` (`src/formatters.d.ts`) — `./formatters`
+
+Canonical stateless multi-currency formatters (`SUPPORTED_CURRENCIES`, `getCurrencyMeta`, `formatCurrency`, `formatSignedCurrency`, `formatDollars`, `formatCompactCurrency`, `formatCompactCap`, `formatPercent`, `formatShares`, `formatCppValue`, `safeNumber`). Enforces JPY/KRW 0-decimal rule, `-symbol` sign convention (`-$1,234`), and non-finite input guards.
+
+### 8. `src/charts.js` (`src/charts.d.ts`) — `./charts`
+
+Framework-agnostic ECharts option/axis/tooltip/legend/print builders (`buildFncBaseOption`, `buildFncGrid`, `buildFncLegend`, `buildFncXAxis`, `buildFncCurrencyYAxis`, `buildFncTooltip`, `renderFncTooltipHtml`, `buildPrintLightOption`, `exportChartAsPrintDataUrl`, `computeNiceTickStep`, `computeAutoAxisInterval`, `ECHARTS_TREE_SHAKE_GUIDE`). Keeps `echarts/core` tree-shaking under consumer control.
+
+### 9. `src/react.js` (`src/react.d.ts`) — `./react`
+
+Opt-in React primitives (plain ES2022 JS via `createElement`, `react` / `react-dom` as optional `peerDependencies`):
+- **`FncEChart`**: `ResizeObserver` sizing, flicker-free `onThemeChange` re-theming (`setTheme` on ECharts 6+), `prefers-reduced-motion`, print light-mode swap, and standardized `empty` / `loading` / `pending` / `stale` / `error` slots.
+- **`useAnimatedNumber`**: Smooth `requestAnimationFrame` easing respecting `prefers-reduced-motion`.
+- **`InfoTooltip`**: Portal tooltip with hover, focus, click-pin, `Escape` dismissal, and viewport clamping.
+
+---
+
+## Release & Pinning (`v1.1.0`)
+
+```bash
+git add -A
+git commit -m "feat: add Milestone S1 theme, styles, formatters, charts, and react primitives (v1.1.0)"
+git tag -a v1.1.0 -m "fnc-shared v1.1.0 — Milestone S1 foundational primitives"
+git push origin main --tags
+```
+
+Consuming apps pin via `package.json`:
+
+```json
+"fnc-shared": "github:frugalnotcheap/fnc-shared#v1.1.0"
+```
+
 ---
 
 ## `schemaVersion` Rules

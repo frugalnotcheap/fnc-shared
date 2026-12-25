@@ -1,6 +1,6 @@
 {
   "name": "fnc-shared",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "type": "module",
   "main": "./src/index.js",
   "types": "./src/index.d.ts",
@@ -24,15 +24,52 @@
     "./dataLoader": {
       "types": "./src/dataLoader.d.ts",
       "import": "./src/dataLoader.js"
+    },
+    "./theme": {
+      "types": "./src/theme.d.ts",
+      "import": "./src/theme.js"
+    },
+    "./styles.css": "./src/styles.css",
+    "./formatters": {
+      "types": "./src/formatters.d.ts",
+      "import": "./src/formatters.js"
+    },
+    "./charts": {
+      "types": "./src/charts.d.ts",
+      "import": "./src/charts.js"
+    },
+    "./react": {
+      "types": "./src/react.d.ts",
+      "import": "./src/react.js"
     }
   },
   "scripts": {
     "dev": "node scripts/dev-server.js",
     "build": "tsc --noEmit",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "echarts": "^6.1.0"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "typescript": "^7.0.2"
   }
 }
