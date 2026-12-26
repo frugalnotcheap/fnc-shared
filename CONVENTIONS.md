@@ -92,19 +92,19 @@ Opt-in React primitives (plain ES2022 JS via `createElement`, `react` / `react-d
 
 ---
 
-## Release & Pinning (`v1.1.0`)
+## Release & Pinning (`v1.1.1`)
 
 ```bash
 git add -A
-git commit -m "feat: add Milestone S1 theme, styles, formatters, charts, and react primitives (v1.1.0)"
-git tag -a v1.1.0 -m "fnc-shared v1.1.0 — Milestone S1 foundational primitives"
+git commit -m "fix(styles): lighten light-mode subtle surface and slider track (v1.1.1)"
+git tag -a v1.1.1 -m "fnc-shared v1.1.1"
 git push origin main --tags
 ```
 
 Consuming apps pin via `package.json`:
 
 ```json
-"fnc-shared": "github:frugalnotcheap/fnc-shared#v1.1.0"
+"fnc-shared": "github:frugalnotcheap/fnc-shared#v1.1.1"
 ```
 
 ---
