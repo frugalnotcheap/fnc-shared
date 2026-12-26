@@ -25,6 +25,8 @@ describe('theme — tokens & ECharts theme builders', () => {
     assert.equal(FNC_PALETTE.light.canvas.from, '#F6F3EC');
     assert.equal(FNC_PALETTE.light.canvas.to, '#EDE8DE');
     assert.equal(FNC_PALETTE.light.surface.card, '#FFFFFF');
+    assert.equal(FNC_PALETTE.light.surface.subtle, '#FAF9F6');
+    assert.equal(FNC_PALETTE.light.surface.recessed, '#F4F0E8');
     assert.equal(FNC_PALETTE.dark.canvas.from, '#070B14');
     assert.equal(FNC_PALETTE.dark.canvas.to, '#0F172A');
     assert.equal(FNC_PALETTE.dark.surface.card, '#0F172A');

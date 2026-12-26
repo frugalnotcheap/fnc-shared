@@ -25,8 +25,8 @@
   --fnc-canvas-gradient: linear-gradient(180deg, #F6F3EC 0%, #EDE8DE 100%);
   --fnc-surface-card: #FFFFFF;
   --fnc-surface-elevated: #FFFFFF;
-  --fnc-surface-subtle: #F4F0E8;
-  --fnc-surface-recessed: #EFEAE0;
+  --fnc-surface-subtle: #FAF9F6;
+  --fnc-surface-recessed: #F4F0E8;
   --fnc-border-hairline: #E2DCD0;
   --fnc-border-subtle: #EBE6DC;
   --fnc-border-strong: #CBC3B4;
@@ -54,7 +54,7 @@
   --fnc-slate: #475569;
 
   --fnc-focus-ring: #059669;
-  --fnc-slider-track: #DDD6C8;
+  --fnc-slider-track: #E2E8F0;
   --fnc-slider-track-height: 4px;
   --fnc-slider-thumb-size: 16px;
   --fnc-slider-thumb-bg: #059669;

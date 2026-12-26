@@ -42,8 +42,8 @@ export const FNC_PALETTE = Object.freeze({
     surface: Object.freeze({
       card: '#FFFFFF',
       elevated: '#FFFFFF',
-      subtle: '#F4F0E8',
-      recessed: '#EFEAE0',
+      subtle: '#FAF9F6',
+      recessed: '#F4F0E8',
       overlay: 'rgba(255, 255, 255, 0.96)',
       backdrop: 'rgba(15, 23, 42, 0.45)',
     }),
